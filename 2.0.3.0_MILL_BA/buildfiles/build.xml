@@ -1,0 +1,152 @@
+<project name="Re Concialation" default="dist" basedir=".">
+
+  <description>
+        SFTP Watcher build file
+  </description>
+  
+  <!-- set global properties for this build -->
+  <property name="version" value="1.0.1.2" />
+  <property name="src" location="D:\30062025MILLICOMERICSSIONBS\2.0.3.0_MILL_BA"/>
+  <property name="classes" location="${src}/classes"/>
+  <property name="maindist"  location="${src}/dist"/>
+  <property name="dist"  location="${maindist}/Agent"/>
+  <property name="lib"  location="lib"/>
+  <property name="libpath"	location="${src}/lib" />
+  <property name="properties"  location="${src}/properties"/>
+  <property name="log"  location="log"/>
+  <property name="bin"  location="${src}/bin"/>
+  <property name="distlib"  location="${dist}/lib"/>
+  <property name="distbin"  location="${dist}"/>
+  <property name="distproperties"  location="${dist}/properties"/>
+  <property name="distlogs"  location="${dist}/log"/>
+  <property name="deprecation" value="true" />
+  <property name="debug" value="on" />
+  <property name="mani" value="custommanifest/MANIFEST.MF" />
+  <property name="mainclass" value="com.agent.utilities.InitiateAll" />
+  <property name="applicationjar" value="agent.jar" />	
+  <property name="applicationlib" value="lib/ant.jar lib/antlr.jar lib/axis-ant.jar lib/axis.jar lib/commons-discovery-0.2.jar lib/commons-logging-1.1.1.jar lib/commons-logging.jar lib/commons-modeler.jar lib/INAgentDTOs.jar lib/jaxb-api-2.1.jar lib/jaxb-impl-2.1.6.jar lib/jaxb-xjc-2.1.6.jar lib/jaxrpc.jar lib/jdom.jar lib/jmxremote.jar lib/jmxremote_optional.jar lib/jmxri.jar lib/jmxtools.jar lib/joesnmp.jar lib/jpos_1.6.4.jar lib/local_policy.jar lib/log4j-1.2.15.jar lib/RRResources_1.1.14.1.jar lib/wsdl4j-1.5.1.jar lib/xercesImpl-2.6.2.jar lib/apache-httpcomponents-httpclient.jar lib/http-core-4.1.jar lib/java-json.jar lib/jbossall-client.jar lib/ojdbc14.jar"/>
+	<property name="wsdlpath" value="${src}/wsdl" />
+ 
+
+  <target name="init" depends="clean">
+    <!-- Create the time stamp -->
+    <tstamp/>
+    <!-- Create the build directory structure used by compile -->
+    <mkdir dir="${classes}"/>
+  	<delete dir="${maindist}"/> 
+  </target>
+  
+  <path id="applicationjar.classpath">
+        <fileset dir="${libpath}">
+            <include name="*.jar"/>
+        </fileset>
+        <pathelement location="${src}/${classes}"/>
+        <pathelement path="${classpath}"/>
+ </path>
+
+
+	
+
+  <target name="compile" depends="init" description="compile the source " >
+    <!-- Compile the java code from ${src} into ${classes} -->
+    <!-- <javac srcdir="${src}" destdir="${classes}"/> -->
+    <javac srcdir="${src}" destdir="${classes}"
+            debug="${debug}"
+            deprecation="${deprecation}" >
+            <classpath refid="applicationjar.classpath" />
+    </javac>
+  </target>
+
+  <target name="dist" depends="compile,generateJATMIClientJar,attinterface" description="generating the agent" >
+    <mkdir dir="${maindist}"/>
+    <mkdir dir="${dist}"/>
+  	 <mkdir dir="${distlib}"/>
+    <copy todir="${distlib}">
+        <fileset dir="${libpath}">
+         <include name="*.jar"/>
+        </fileset>
+    </copy>
+    <mkdir dir="${distproperties}"/>
+    <copy todir="${distproperties}">
+        <fileset dir="${properties}">
+          <include name="*.*"/>
+        </fileset>
+    </copy>
+   
+    <copy todir="${distbin}">
+        <fileset dir="${bin}">
+           <include name="*.*"/>
+        </fileset>
+    </copy>
+    <mkdir dir="${distlogs}"/>
+    <!-- Put everything in ${classes} into the agent.jar file -->
+    <jar jarfile="${dist}/${applicationjar}"  basedir="${classes}">
+    <manifest>
+         <attribute name="Main-Class" value="${mainclass}"/>
+         <attribute name="Class-Path" value="${applicationlib}"/>
+    </manifest>
+    </jar>
+  	
+    
+  </target>
+
+  <target name="clean"  description="clean up" >
+    <!-- Delete the ${build} and ${dist} directory trees -->
+    <delete dir="${classes}"/>
+    <delete dir="${maindist}"/>
+  </target>
+  
+	
+	<taskdef name="axis-wsdl2java" classname="org.apache.axis.tools.ant.wsdl.Wsdl2javaAntTask" >
+					    <classpath refid="applicationjar.classpath"/>
+		</taskdef>
+	
+	<target name="attinterface">
+		<!--	<echo message="Building the AT and T services ../wsdl/ATT/ATT.wsdl  ..."/>
+				<axis-wsdl2java serverside="false" url="E:/Old D Drive Data/perforcecode/Boznet/Agent/wsdl/ATT/ATT.wsdl"  output="${src}" verbose="true">
+				<mapping namespace="http://tempuri.org/" package="com.operator.integrations.att" /> 
+			</axis-wsdl2java> -->
+		</target>
+	
+	
+	<target name="rpminterface">
+				<echo message="Building the rpm services ../wsdl/RPM/rpm.wsdl  ..."/>
+					<axis-wsdl2java serverside="false" url="E:/Old D Drive Data/perforcecode/Boznet/Agent/wsdl/RPM/rpm.wsdl"  output="${src}" verbose="true">
+					<mapping namespace="http://productsandServices.com/" package="com.operator.integrations.rpm" /> 
+				</axis-wsdl2java> 
+			</target>
+	
+	<target name="teriainterface">
+					<!--<echo message="Building the teria services ../wsdl/teria/teria.wsdl  ..."/>
+						<axis-wsdl2java serverside="false" url="http://wsdev.teria.mx:8080/WSTERIA/teria?wsdl"  output="${src}" verbose="true">
+						<mapping namespace="http://webservices/" package="com.operator.integrations.teria" /> 
+					</axis-wsdl2java> -->
+				</target>
+	
+	
+	<target name="generateRmiStub">
+			<echo message="Creating stub file ..."/>
+			<rmic classname="com.xius.tuxedo.jatmi.rmi.AltamiraServiceImpl" base="${src}/classes" stubversion="1.2"/>
+		</target>
+		<!-- To run this independent target, first run target <generateRmiStub> -->
+		<target name="generateJATMIClientJar" depends="generateRmiStub">
+			<tstamp/>
+			<mkdir dir="${src}/clientJars"/>
+			<delete file="${src}/clientJars/jatmiclient_${version}.jar"/>
+			<tstamp/>
+			<echo message="Creating JATMIClinet Jar jatmiclient_${version}.jar file..."/>
+			<jar jarfile="${src}/clientJars/jatmiclient_${version}.jar">
+					<fileset dir="${src}/classes" includes = "**/**/rmi/AltamiraServiceRemote.class,
+					**/**/rmi/AltamiraServiceImpl_Stub.class,
+					**/**/socketfactory/*.class,
+					com/xius/tuxedo/jatmi/dto/AltamiraAgentDTO.class, 
+					com/xius/tuxedo/jatmi/irp/dto/*.class,
+					com/xius/tuxedo/jatmi/iso/dto/*.class,
+					com/xius/tuxedo/jatmi/agentworkflow/*.class,
+					com/xius/tuxedo/jatmi/constants/AgentDTOConstants.class" />
+			</jar>
+		</target>
+	
+	
+</project>
+

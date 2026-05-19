@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<billingInterfaceDetails>
+
+
+<billinginterfaces>
+	<entry>
+		<key>DOMESTIC</key>
+		<value>com.xius.tuxedo.jatmi.DomesticBillingServices</value>
+	</entry>
+	
+	<entry>
+		<key>TELEFONICA</key>
+		<value>com.operator.integrations.telefonica.TelefonicaClientDelegate</value>
+	</entry>
+
+	<entry>
+		<key>ATT</key>
+		<value>com.operator.integrations.att.ATTClientDelegate</value>
+	</entry>
+
+	<entry>
+		<key>MICROSAFE</key>
+		<value>com.operator.integrations.microsafe.MicrosafeClientDelegate</value>
+	</entry>
+	<entry>
+		<key>MIDDLE</key>
+		<value>com.operator.integrations.millicom.MillicomClientDelegate</value>
+	</entry>
+	<entry>
+		<key>RPM</key>
+		<value>com.operator.integrations.rpm.RPMClientDelegate</value>
+	</entry>
+
+	<entry>
+		<key>TERIA</key>
+		<value>com.operator.integrations.teria.TeriaClientDelegate</value>
+	</entry>
+	<entry>
+		<key>default</key>
+		<value>com.xius.tuxedo.jatmi.DomesticBillingServices</value>
+	</entry>
+</billinginterfaces>
+
+</billingInterfaceDetails>

@@ -1,0 +1,495 @@
+May-22-2025 19:07:05 INFO  jatmi.rmi.AltamiraServiceImpl serviceConnection.29  - 52429:accreq AltamiraServiceImpl.serviceConnection() Start 
+May-22-2025 19:07:05 INFO  jatmi.rmi.AltamiraServiceImpl serviceConnection.32  - accreq : PmReqInitTime ==> 1747921025031  Total Time Taken to Land PM Req in Agent ===> -3 milli seconds
+May-22-2025 19:07:05 INFO  jatmi.rmi.AltamiraServiceImpl serviceConnection.37  - altamiraAgentDTO FROM PM APPLICATION ======>{ISASYNCHRONOUSRECHARGE=false, INTERFACE_NAME=MIDDLE, COUNTRY=NIO, SUBSCRIBER_ID=9834123, SYSTEM_ID_OR=1003701234, SYSTEM_TYPE=simfonics, BRAND_ID=1, AGENT_REQ_INITIATED_TIME_IN_PM=1747921025031, MVNO=1003701234, MSISDN=9834123, LANGUAGE=EN, TRANSID=52429}
+May-22-2025 19:07:05 INFO  jatmi.rmi.AltamiraServiceImpl serviceConnection.41  - 52429:accreq AltamiraServiceImpl.serviceConnection() Start SYSTEM_TYPE=====>>>simfonics
+May-22-2025 19:07:05 INFO  jatmi.rmi.AltamiraServiceImpl serviceConnection.42  - 52429:accreq AltamiraServiceImpl.serviceConnection() Start INTERFACE_NAME=====>>>MIDDLE
+May-22-2025 19:07:05 INFO  jatmi.rmi.AltamiraServiceImpl serviceConnection.44  - PLANENAME:::
+May-22-2025 19:07:05 INFO  bs.integrationImpl.EricssonReversal reversalRequestGeneralUpdate.49  - ****** Starting Reversal Request GeneralUpdate Method******
+May-22-2025 19:07:05 INFO  bs.integrationImpl.EricssonReversal mappingAltamiraAgentDTOtoEricssonBillingSystemDTO.158  - ****** Processing Recharge Request Inputs from PM******
+May-22-2025 19:07:05 INFO  bs.integrationImpl.EricssonReversal mappingAltamiraAgentDTOtoEricssonBillingSystemDTO.159  - ****** OriginTransactionID Input from PM ******52429
+May-22-2025 19:07:05 INFO  bs.integrationImpl.EricssonReversal mappingAltamiraAgentDTOtoEricssonBillingSystemDTO.160  - ****** OriginOperatorID Input from PM******
+May-22-2025 19:07:05 INFO  bs.integrationImpl.EricssonReversal mappingAltamiraAgentDTOtoEricssonBillingSystemDTO.161  - ****** SubscriberNumber Input from PM******9834123
+May-22-2025 19:07:05 INFO  bs.integrationImpl.EricssonReversal mappingAltamiraAgentDTOtoEricssonBillingSystemDTO.162  - ****** TransactionAmount Input from PM******
+May-22-2025 19:07:05 INFO  bs.integrationImpl.EricssonReversal mappingAltamiraAgentDTOtoEricssonBillingSystemDTO.163  - ****** OriginTimeStamp Input from PM******
+May-22-2025 19:07:05 INFO  bs.integrationImpl.EricssonReversal convertingIntoISODateFormat.193  - --->>Before Converting original format Date22-05-2025
+May-22-2025 19:07:05 INFO  bs.integrationImpl.EricssonReversal convertingIntoISODateFormat.195  - Old Format :   22-05-2025
+May-22-2025 19:07:05 INFO  bs.integrationImpl.EricssonReversal convertingIntoISODateFormat.196  - --->>After Converting to ISO8061 format Date22-05-2025
+May-22-2025 19:07:05 INFO  bs.integrationImpl.EricssonReversal convertingIntoISODateFormat.198  - New Format :   2025-05-22 T00:00:00Z
+May-22-2025 19:07:05 INFO  bs.integrationImpl.EricssonReversal passingXMLRequest.227  - Reversal response ============><?xml version="1.0" encoding="UTF-8"?>
+<methodResponse>
+    <params>
+        <param>
+            <value>
+                <struct>
+                    <member>
+                        <name>accountFlagsAfter</name>
+                        <value>
+                            <struct>
+                                <member>
+                                    <name>activationStatusFlag</name>
+                                    <value>
+                                        <boolean>1</boolean>
+                                    </value>
+                                </member>
+                                <member>
+                                    <name>negativeBarringStatusFlag</name>
+                                    <value>
+                                        <boolean>0</boolean>
+                                    </value>
+                                </member>
+                                <member>
+                                    <name>serviceFeePeriodExpiryFlag</name>
+                                    <value>
+                                        <boolean>0</boolean>
+                                    </value>
+                                </member>
+                                <member>
+                                    <name>serviceFeePeriodWarningActiveFlag</name>
+                                    <value>
+                                        <boolean>0</boolean>
+                                    </value>
+                                </member>
+                                <member>
+                                    <name>supervisionPeriodExpiryFlag</name>
+                                    <value>
+                                        <boolean>0</boolean>
+                                    </value>
+                                </member>
+                                <member>
+                                    <name>supervisionPeriodWarningActiveFlag</name>
+                                    <value>
+                                        <boolean>0</boolean>
+                                    </value>
+                                </member>
+                            </struct>
+                        </value>
+                    </member>
+                    <member>
+                        <name>accountFlagsBefore</name>
+                        <value>
+                            <struct>
+                                <member>
+                                    <name>activationStatusFlag</name>
+                                    <value>
+                                        <boolean>1</boolean>
+                                    </value>
+                                </member>
+                                <member>
+                                    <name>negativeBarringStatusFlag</name>
+                                    <value>
+                                        <boolean>0</boolean>
+                                    </value>
+                                </member>
+                                <member>
+                                    <name>serviceFeePeriodExpiryFlag</name>
+                                    <value>
+                                        <boolean>0</boolean>
+                                    </value>
+                                </member>
+                                <member>
+                                    <name>serviceFeePeriodWarningActiveFlag</name>
+                                    <value>
+                                        <boolean>0</boolean>
+                                    </value>
+                                </member>
+                                <member>
+                                    <name>supervisionPeriodExpiryFlag</name>
+                                    <value>
+                                        <boolean>0</boolean>
+                                    </value>
+                                </member>
+                                <member>
+                                    <name>supervisionPeriodWarningActiveFlag</name>
+                                    <value>
+                                        <boolean>0</boolean>
+                                    </value>
+                                </member>
+                            </struct>
+                        </value>
+                    </member>
+                    <member>
+                        <name>availableServerCapabilities</name>
+                        <value>
+                            <array>
+                                <data>
+                                    <value>
+                                        <i4>809976516</i4>
+                                    </value>
+                                    <value>
+                                        <i4>1669788652</i4>
+                                    </value>
+                                    <value>
+                                        <i4>8</i4>
+                                    </value>
+                                </data>
+                            </array>
+                        </value>
+                    </member>
+                    <member>
+                        <name>currency1</name>
+                        <value>
+                            <string>USD</string>
+                        </value>
+                    </member>
+                    <member>
+                        <name>dedicatedAccountChangeInformation</name>
+                        <value>
+                            <array>
+                                <data>
+                                    <value>
+                                        <struct>
+                                            <member>
+                                                <name>dedicatedAccountActiveValue1</name>
+                                                <value>
+                                                    <string>2490000</string>
+                                                </value>
+                                            </member>
+                                            <member>
+                                                <name>dedicatedAccountID</name>
+                                                <value>
+                                                    <i4>1</i4>
+                                                </value>
+                                            </member>
+                                            <member>
+                                                <name>dedicatedAccountUnitType</name>
+                                                <value>
+                                                    <i4>1</i4>
+                                                </value>
+                                            </member>
+                                            <member>
+                                                <name>dedicatedAccountValue1</name>
+                                                <value>
+                                                    <string>2490000</string>
+                                                </value>
+                                            </member>
+                                        </struct>
+                                    </value>
+                                    <value>
+                                        <struct>
+                                            <member>
+                                                <name>dedicatedAccountActiveValue1</name>
+                                                <value>
+                                                    <string>2490000</string>
+                                                </value>
+                                            </member>
+                                            <member>
+                                                <name>dedicatedAccountID</name>
+                                                <value>
+                                                    <i4>37100000</i4>
+                                                </value>
+                                            </member>
+                                            <member>
+                                                <name>dedicatedAccountUnitType</name>
+                                                <value>
+                                                    <i4>1</i4>
+                                                </value>
+                                            </member>
+                                            <member>
+                                                <name>dedicatedAccountValue1</name>
+                                                <value>
+                                                    <string>2490000</string>
+                                                </value>
+                                            </member>
+                                        </struct>
+                                    </value>
+                                </data>
+                            </array>
+                        </value>
+                    </member>
+                    <member>
+                        <name>negotiatedCapabilities</name>
+                        <value>
+                            <array>
+                                <data>
+                                    <value>
+                                        <i4>0</i4>
+                                    </value>
+                                </data>
+                            </array>
+                        </value>
+                    </member>
+                    <member>
+                        <name>originOperatorID</name>
+                        <value>
+                            <string>560015</string>
+                        </value>
+                    </member>
+                    <member>
+                        <name>originTransactionID</name>
+                        <value>
+                            <string>17000000000000000001</string>
+                        </value>
+                    </member>
+                    <member>
+                        <name>responseCode</name>
+                        <value>
+                            <i4>0</i4>
+                        </value>
+                    </member>
+                </struct>
+            </value>
+        </param>
+    </params>
+</methodResponse>
+May-22-2025 19:07:05 INFO  bs.integrationImpl.EricssonReversal xmlToObjectConverterForDedicateAccountOInformation.276  - response<?xml version="1.0" encoding="UTF-8"?>
+<methodResponse>
+    <params>
+        <param>
+            <value>
+                <struct>
+                    <member>
+                        <name>accountFlagsAfter</name>
+                        <value>
+                            <struct>
+                                <member>
+                                    <name>activationStatusFlag</name>
+                                    <value>
+                                        <boolean>1</boolean>
+                                    </value>
+                                </member>
+                                <member>
+                                    <name>negativeBarringStatusFlag</name>
+                                    <value>
+                                        <boolean>0</boolean>
+                                    </value>
+                                </member>
+                                <member>
+                                    <name>serviceFeePeriodExpiryFlag</name>
+                                    <value>
+                                        <boolean>0</boolean>
+                                    </value>
+                                </member>
+                                <member>
+                                    <name>serviceFeePeriodWarningActiveFlag</name>
+                                    <value>
+                                        <boolean>0</boolean>
+                                    </value>
+                                </member>
+                                <member>
+                                    <name>supervisionPeriodExpiryFlag</name>
+                                    <value>
+                                        <boolean>0</boolean>
+                                    </value>
+                                </member>
+                                <member>
+                                    <name>supervisionPeriodWarningActiveFlag</name>
+                                    <value>
+                                        <boolean>0</boolean>
+                                    </value>
+                                </member>
+                            </struct>
+                        </value>
+                    </member>
+                    <member>
+                        <name>accountFlagsBefore</name>
+                        <value>
+                            <struct>
+                                <member>
+                                    <name>activationStatusFlag</name>
+                                    <value>
+                                        <boolean>1</boolean>
+                                    </value>
+                                </member>
+                                <member>
+                                    <name>negativeBarringStatusFlag</name>
+                                    <value>
+                                        <boolean>0</boolean>
+                                    </value>
+                                </member>
+                                <member>
+                                    <name>serviceFeePeriodExpiryFlag</name>
+                                    <value>
+                                        <boolean>0</boolean>
+                                    </value>
+                                </member>
+                                <member>
+                                    <name>serviceFeePeriodWarningActiveFlag</name>
+                                    <value>
+                                        <boolean>0</boolean>
+                                    </value>
+                                </member>
+                                <member>
+                                    <name>supervisionPeriodExpiryFlag</name>
+                                    <value>
+                                        <boolean>0</boolean>
+                                    </value>
+                                </member>
+                                <member>
+                                    <name>supervisionPeriodWarningActiveFlag</name>
+                                    <value>
+                                        <boolean>0</boolean>
+                                    </value>
+                                </member>
+                            </struct>
+                        </value>
+                    </member>
+                    <member>
+                        <name>availableServerCapabilities</name>
+                        <value>
+                            <array>
+                                <data>
+                                    <value>
+                                        <i4>809976516</i4>
+                                    </value>
+                                    <value>
+                                        <i4>1669788652</i4>
+                                    </value>
+                                    <value>
+                                        <i4>8</i4>
+                                    </value>
+                                </data>
+                            </array>
+                        </value>
+                    </member>
+                    <member>
+                        <name>currency1</name>
+                        <value>
+                            <string>USD</string>
+                        </value>
+                    </member>
+                    <member>
+                        <name>dedicatedAccountChangeInformation</name>
+                        <value>
+                            <array>
+                                <data>
+                                    <value>
+                                        <struct>
+                                            <member>
+                                                <name>dedicatedAccountActiveValue1</name>
+                                                <value>
+                                                    <string>2490000</string>
+                                                </value>
+                                            </member>
+                                            <member>
+                                                <name>dedicatedAccountID</name>
+                                                <value>
+                                                    <i4>1</i4>
+                                                </value>
+                                            </member>
+                                            <member>
+                                                <name>dedicatedAccountUnitType</name>
+                                                <value>
+                                                    <i4>1</i4>
+                                                </value>
+                                            </member>
+                                            <member>
+                                                <name>dedicatedAccountValue1</name>
+                                                <value>
+                                                    <string>2490000</string>
+                                                </value>
+                                            </member>
+                                        </struct>
+                                    </value>
+                                    <value>
+                                        <struct>
+                                            <member>
+                                                <name>dedicatedAccountActiveValue1</name>
+                                                <value>
+                                                    <string>2490000</string>
+                                                </value>
+                                            </member>
+                                            <member>
+                                                <name>dedicatedAccountID</name>
+                                                <value>
+                                                    <i4>37100000</i4>
+                                                </value>
+                                            </member>
+                                            <member>
+                                                <name>dedicatedAccountUnitType</name>
+                                                <value>
+                                                    <i4>1</i4>
+                                                </value>
+                                            </member>
+                                            <member>
+                                                <name>dedicatedAccountValue1</name>
+                                                <value>
+                                                    <string>2490000</string>
+                                                </value>
+                                            </member>
+                                        </struct>
+                                    </value>
+                                </data>
+                            </array>
+                        </value>
+                    </member>
+                    <member>
+                        <name>negotiatedCapabilities</name>
+                        <value>
+                            <array>
+                                <data>
+                                    <value>
+                                        <i4>0</i4>
+                                    </value>
+                                </data>
+                            </array>
+                        </value>
+                    </member>
+                    <member>
+                        <name>originOperatorID</name>
+                        <value>
+                            <string>560015</string>
+                        </value>
+                    </member>
+                    <member>
+                        <name>originTransactionID</name>
+                        <value>
+                            <string>17000000000000000001</string>
+                        </value>
+                    </member>
+                    <member>
+                        <name>responseCode</name>
+                        <value>
+                            <i4>0</i4>
+                        </value>
+                    </member>
+                </struct>
+            </value>
+        </param>
+    </params>
+</methodResponse>
+May-22-2025 19:07:05 INFO  bs.integrationImpl.EricssonReversal xmlToObjectConverterForDedicateAccountOInformation.277  - parserinstance taken: 1 ms
+May-22-2025 19:07:05 INFO  bs.integrationImpl.EricssonReversal xmlToObjectConverterForDedicateAccountOInformation.279  - inputstream taken: 1 ms
+May-22-2025 19:07:05 INFO  bs.integrationImpl.EricssonReversal xmlToObjectConverterForDedicateAccountOInformation.282  - parsing conversion taken: 4 ms
+May-22-2025 19:07:05 INFO  bs.integrationImpl.EricssonReversal xmlToObjectConverterForDedicateAccountOInformation.285  - Time taken: 4 ms
+May-22-2025 19:07:05 INFO  bs.integrationImpl.EricssonReversal passingXMLRequest.233  - altamiraAgentDTO.GENERAL_GET_DEDICATED_ACCOUNT_LISTGeneralGetDedicatedAccountInformationResponseDTO [dedicatedAccountInformation=[GeneralGetDedicatedAccountInformationDTO [dedicatedAccountActiveValue1=2490000, dedicatedAccountID=1, dedicatedAccountUnitType=1, dedicatedAccountValue1=2490000, expiryDate=null, startDate=null], GeneralGetDedicatedAccountInformationDTO [dedicatedAccountActiveValue1=2490000, dedicatedAccountID=37100000, dedicatedAccountUnitType=1, dedicatedAccountValue1=2490000, expiryDate=null, startDate=null]]]
+May-22-2025 19:07:05 INFO  bs.integrationImpl.EricssonReversal passingXMLRequest.238  - xmlToObjectConverter total time taken2 62
+May-22-2025 19:07:05 INFO  bs.integrationImpl.EricssonReversal reversalRequestGeneralUpdate.149  - ****** Ending Recharge Request Refil Method******
+May-22-2025 19:07:05 INFO  jatmi.rmi.AltamiraServiceImpl serviceConnection.66  - Ericsson Subscriber Enqquiry Service
+May-22-2025 19:07:05 INFO  bs.integrationImpl.SubscriberInfoGeneralGet subscriberGeneralGet.52  - ****** Starting subscriber Info General Get Method******
+May-22-2025 19:07:05 INFO  bs.integrationImpl.SubscriberInfoGeneralGet mappingAltamiraAgentDTOtoEricssonBillingSystemDTO.160  - ****** Processing General Get Request Inputs from PM******
+May-22-2025 19:07:05 INFO  bs.integrationImpl.SubscriberInfoGeneralGet mappingAltamiraAgentDTOtoEricssonBillingSystemDTO.161  - ****** OriginTransactionID Input from PM ******
+May-22-2025 19:07:05 INFO  bs.integrationImpl.SubscriberInfoGeneralGet mappingAltamiraAgentDTOtoEricssonBillingSystemDTO.162  - ****** OriginOperatorID Input from PM******
+May-22-2025 19:07:05 INFO  bs.integrationImpl.SubscriberInfoGeneralGet mappingAltamiraAgentDTOtoEricssonBillingSystemDTO.163  - ****** SubscriberNumber Input from PM******
+May-22-2025 19:07:05 INFO  bs.integrationImpl.SubscriberInfoGeneralGet mappingAltamiraAgentDTOtoEricssonBillingSystemDTO.164  - ****** OriginTimeStamp Input from PM******
+May-22-2025 19:07:05 INFO  bs.integrationImpl.SubscriberInfoGeneralGet convertingIntoISODateFormat.192  - --->>Before Converting original format Date22-05-2025
+May-22-2025 19:07:05 INFO  bs.integrationImpl.SubscriberInfoGeneralGet convertingIntoISODateFormat.194  - Old Format :   22-05-2025
+May-22-2025 19:07:05 INFO  bs.integrationImpl.SubscriberInfoGeneralGet convertingIntoISODateFormat.195  - --->>After Converting to ISO8061 format Date22-05-2025
+May-22-2025 19:07:05 INFO  bs.integrationImpl.SubscriberInfoGeneralGet convertingIntoISODateFormat.197  - New Format :   2025-05-22 T00:00:00Z
+May-22-2025 19:07:05 INFO  bs.integrationImpl.SubscriberInfoGeneralGet subscriberGeneralGet.118  - generalGet Request xmlBuilder<?xml version="1.0"?>
+<methodCall>
+<methodName>GeneralGet</methodName>
+<params><param><value><struct>
+<member><name>originNodeType</name><value><string>EXT</string></value></member>
+<member><name>originHostName</name><value><string>PAYMENTM</string></value></member>
+<member><name>originTransactionID</name><value><string></string></value></member>
+<member><name>originTimeStamp</name><value><dateTime.iso8601>2025-05-22 T00:00:00Z</dateTime.iso8601></value></member>
+<member><name>originOperatorID</name><value><string></string></value></member>
+<member><name>subscriberNumberNAI</name><value><int>2/int></value></member>
+<member><name>subscriberNumber</name><value><string></string></value></member>
+<member><name>negotiatedCapabilities</name><value><array><data><value><int>809976516</int></value><value><int>1636234220</int></value></data></array></value></member>
+<member><name>requestSubscriberInformationFlag</name><value><boolean>1</boolean></value></member>
+<member><name>requestOfferInformationFlag</name><value><boolean>1</boolean></value></member>
+<member><name>requestActiveOffersFlag</name><value><boolean>1</boolean></value></member>
+<member><name>getUsageThresholdsAndCountersFlag</name><value><boolean>1</boolean></value></member>
+<member><name>requestDedicatedAccountInformationFlag</name><value><boolean>1</boolean></value></member>
+<member><name>requestAccumulatorsFlag</name><value><boolean>1</boolean></value></member>
+<member><name>requestPamInformationFlag</name><value><boolean>1</boolean></value></member>
+<member><name>messageCapabilityFlag</name><value><struct><member><name>accountActivationFlag</name><value><boolean>1</boolean></value></member></struct></value></member>
+</struct></value></param></params>
+</methodCall>
+May-22-2025 19:07:05 INFO  bs.integrationImpl.SubscriberInfoGeneralGet passingXMLRequest.228  - REVERSAL_ENQUIRY_FLAG========> 
+May-22-2025 19:07:05 INFO  bs.integrationImpl.SubscriberInfoGeneralGet passingXMLRequest.292  - xmlToObjectConverter total time taken2 47
+May-22-2025 19:07:05 INFO  bs.integrationImpl.SubscriberInfoGeneralGet subscriberGeneralGet.151  - ****** Ending Recharge Request Refil Method******
+May-22-2025 19:07:05 INFO  jatmi.rmi.AltamiraServiceImpl serviceConnection.110  - 52429:accreq AltamiraServiceImpl.serviceConnection() Start CLASS_NAME=====>>>com.operator.integrations.millicom.MillicomClientDelegate@61141f
+May-22-2025 19:07:05 INFO  jatmi.rmi.AltamiraServiceImpl serviceConnection.116  - 52429 : Total time duration with in JATMI Agent 118milli seconds
+May-22-2025 19:07:05 INFO  jatmi.rmi.AltamiraServiceImpl serviceConnection.119  - 52429:accreq AltamiraServiceImpl.serviceConnection() End 

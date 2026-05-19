@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<teriaConfigurations>
+
+		<wsdlUrl>http://wsdev.teria.mx:8080/WSTERIA/teria?wsdl</wsdlUrl><!--test URL= http://prueba.tiempoaireiusacell.com.mx:8018/wstdst.asmx -->
+		<company>INTEGRACION</company>
+		<externalPrefix>201</externalPrefix>
+		<userKey>usuario</userKey>
+		<passWord>e10adc3949ba59abbe56e057f20f883e</passWord>
+		<timeOut>60</timeOut><!-- secs -->
+		<saleCheckTimeout>10</saleCheckTimeout><!--in secs -->
+		<validateTicketTimerPeriod>86400</validateTicketTimerPeriod>
+		<currencyId>MX</currencyId>
+<responsecodesMapping>
+			<entry>
+				<key>00</key>
+				<value>
+					<mappedResponseCode>00</mappedResponseCode>
+					<mappedResponseDescription>Transaction Success</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>1000</key>
+				<value>
+					<mappedResponseCode>TER_18</mappedResponseCode>
+					<mappedResponseDescription>Unable To Communicate Teria System</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>1001</key>
+				<value>
+					<mappedResponseCode>TER_19</mappedResponseCode>
+					<mappedResponseDescription>Transaction Timeout</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>1002</key>
+				<value>
+					<mappedResponseCode>TER_20</mappedResponseCode>
+					<mappedResponseDescription>Unable to get Ticket</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>999</key>
+				<value>
+					<mappedResponseCode>TER_21</mappedResponseCode>
+					<mappedResponseDescription>General Error</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<!-- Teria errors start -->
+			
+			<entry>
+				<key>01</key>
+				<value>
+					<mappedResponseCode>TER_01</mappedResponseCode>
+					<mappedResponseDescription>Invalid subscriber phone number/phone number doesn’t support the service</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<entry>
+				<key>02</key>
+				<value>
+					<mappedResponseCode>TER_02</mappedResponseCode>
+					<mappedResponseDescription>Destination unavailable</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<entry>
+				<key>03</key>
+				<value>
+					<mappedResponseCode>TER_03</mappedResponseCode>
+					<mappedResponseDescription>Data packet or invalid amount</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>04</key>
+				<value>
+					<mappedResponseCode>TER_04</mappedResponseCode>
+					<mappedResponseDescription>Susceptible Phone No Activation or Subscription</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>05</key>
+				<value>
+					<mappedResponseCode>TER_05</mappedResponseCode>
+					<mappedResponseDescription>Insufficient credit</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>06</key>
+				<value>
+					<mappedResponseCode>TER_06</mappedResponseCode>
+					<mappedResponseDescription>Ongoing maintenance TELCEL</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>07</key>
+				<value>
+					<mappedResponseCode>TER_07</mappedResponseCode>
+					<mappedResponseDescription>Rejection transaction table filled</mappedResponseDescription>
+				</value>
+			</entry>			
+			<entry>
+				<key>08</key>
+				<value>
+					<mappedResponseCode>TER_08</mappedResponseCode>
+					<mappedResponseDescription>Internal rejection time out</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>09</key>
+				<value>
+					<mappedResponseCode>TER_09</mappedResponseCode>
+					<mappedResponseDescription>Authorizer not available</mappedResponseDescription>
+				</value>
+			</entry>		
+			<entry>
+				<key>10</key>
+				<value>
+					<mappedResponseCode>TER_10</mappedResponseCode>
+					<mappedResponseDescription>Service Manager not available, more information * 264</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>11</key>
+				<value>
+					<mappedResponseCode>TER_11</mappedResponseCode>
+					<mappedResponseDescription>Have a valid subscription, you can just hire within the last 24hrs of the current subscription</mappedResponseDescription>
+				</value>
+			</entry>			
+			<entry>
+				<key>12</key>
+				<value>
+					<mappedResponseCode>TER_12</mappedResponseCode>
+					<mappedResponseDescription>If you can not hire Black Berry Nokia Messaging / Broadband and vice versa / Your request cannot be processed, currently it has assets other package.</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>13</key>
+				<value>
+					<mappedResponseCode>TER_13</mappedResponseCode>
+					<mappedResponseDescription>To register a product must be international roaming product national; if they do not have it, you can not activate the service.</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>14</key>
+				<value>
+					<mappedResponseCode>TER_14</mappedResponseCode>
+					<mappedResponseDescription>Activation not allowed for the region.</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<entry>
+				<key>21</key>
+				<value>
+					<mappedResponseCode>TER_15</mappedResponseCode>
+					<mappedResponseDescription>Transaction not processed by the provider</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>33</key>
+				<value>
+					<mappedResponseCode>TER_16</mappedResponseCode>
+					<mappedResponseDescription>Ticket expired</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>50</key>
+				<value>
+					<mappedResponseCode>TER_17</mappedResponseCode>
+					<mappedResponseDescription>Erroneous XML format</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key></key>
+				<value>
+					<mappedResponseCode>TER_21</mappedResponseCode>
+					<mappedResponseDescription>Unable to get response</mappedResponseDescription>
+				</value>
+			</entry>
+			<!-- teria errors end -->
+
+</responsecodesMapping>
+
+
+
+</teriaConfigurations>

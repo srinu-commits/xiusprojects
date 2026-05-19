@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<telefonicaClientConfiguarations>
+
+	<!-- telefonica iso pos client configuartions -->
+	<ipAddress>10.10.21.75</ipAddress>
+	<port>17000</port>
+	<!-- <messageHeader>49534f303230353030303535</messageHeader> -->
+	
+	<messageHeader>ISO020503355</messageHeader>
+	
+	<packagerPath>E:/Old D Drive Data/perforcecode/TMC/BillingAgent/1.1.0.1/properties/mexicoPackager.xml</packagerPath>
+	<isoLogConfiguaration>E:/Old D Drive Data/perforcecode/TMC/BillingAgent/1.1.0.1/iso.log</isoLogConfiguaration>
+	<!-- #Based on below config iso log file will rotate.in secs(EX:86400 per day)-if disabled file will be rotate based on size configured -->
+	<isoLogTimerEnabled>false</isoLogTimerEnabled>
+	<isoLogTimerValue>86400</isoLogTimerValue>
+	<isoLogFileSize>25</isoLogFileSize><!-- #Based on below config iso log file will rotate-IN MB(1024*1024) -->
+	
+	<responseTimeout>30</responseTimeout><!-- in secs -->
+	<enableLogonEcho>true</enableLogonEcho>
+	<echoTimeInterval>30</echoTimeInterval> <!-- in secs -->
+	<autoReversalEnable>false</autoReversalEnable><!-- recharge timeout autoreversal enable or not-->
+	
+	<!-- iso request constants -->
+	<acquiringInstitutionId>234</acquiringInstitutionId><!-- 32 -->
+	<track2data>0000000000000000=</track2data><!-- 35 -->
+	<terminalId>10MON50PPL003   </terminalId><!-- 41 -->
+	<cardAcceptorLocationName>BOZNET                </cardAcceptorLocationName><!-- 43 -->
+	<additionalData>A                       A10MON50PPL003      </additionalData><!-- 31 -->
+	<atmTerminalData>234+000</atmTerminalData><!-- 48 -->
+	<cardIssuerAndAuthorizer>            P</cardIssuerAndAuthorizer><!-- 61 -->
+	<receivingInstitutionId>234</receivingInstitutionId><!-- 100 -->
+	<accountIdentification>10MON</accountIdentification><!-- 102 -->
+	<packetCodeStartingPosition>21</packetCodeStartingPosition>
+	
+	<transactionTypeRequestMappings>
+		
+		<entry>
+			<key>REC</key>
+			<value>
+			<processingCode>650000</processingCode>
+			<token>TELEA</token>
+			</value>
+		</entry>
+		<entry>
+			<key>PKT</key>
+			<value>
+			<processingCode>650300</processingCode>
+			<token>TELEH</token>
+			</value>
+		</entry>
+		<entry>
+			<key>AGR</key>
+			<value>
+			<processingCode>650100</processingCode>
+			<token>TELEA</token>
+			</value>
+		</entry>
+		<entry>
+			<key>SGR</key>
+			<value>
+			<processingCode>650500</processingCode>
+			<token>TELEA</token>
+			</value>
+		</entry>
+		<entry>
+			<key>ELK</key>
+			<value>
+			<processingCode>650400</processingCode>
+			<token>TELEA</token>
+			</value>
+		</entry>
+	
+	
+	</transactionTypeRequestMappings>
+	
+	
+
+<responsecodesMapping>
+			<entry>
+				<key>00</key>
+				<value>
+					<mappedResponseCode>00</mappedResponseCode>
+					<mappedResponseDescription>Transaction Successful</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>100</key>
+				<value>
+					<mappedResponseCode>TF_100</mappedResponseCode>
+					<mappedResponseDescription>Internal Server Error</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>101</key>
+				<value>
+					<mappedResponseCode>TF_101</mappedResponseCode>
+					<mappedResponseDescription>Transaction Timeout</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>102</key>
+				<value>
+					<mappedResponseCode>TF_102</mappedResponseCode>
+					<mappedResponseDescription>Unable To Communicate Billing System</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>103</key>
+				<value>
+					<mappedResponseCode>TF_103</mappedResponseCode>
+					<mappedResponseDescription>Transaction Type not defined</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<!-- telefonica errors start -->
+			
+			<entry>
+				<key>83</key>
+				<value>
+					<mappedResponseCode>TF_01</mappedResponseCode>
+					<mappedResponseDescription>Invalid Subscriber</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<entry>
+				<key>47</key>
+				<value>
+					<mappedResponseCode>TF_01</mappedResponseCode>
+					<mappedResponseDescription>Invalid Subscriber</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			
+			<entry>
+				<key>94</key>
+				<value>
+					<mappedResponseCode>TF_02</mappedResponseCode>
+					<mappedResponseDescription>Transaction Already Reversed</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>01</key>
+				<value>
+					<mappedResponseCode>TF_03</mappedResponseCode>
+					<mappedResponseDescription>Invalid Partner</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>15</key>
+				<value>
+					<mappedResponseCode>TF_03</mappedResponseCode>
+					<mappedResponseDescription>Invalid Partner</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>13</key>
+				<value>
+					<mappedResponseCode>TF_04</mappedResponseCode>
+					<mappedResponseDescription>Invalid Amount</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>40</key>
+				<value>
+					<mappedResponseCode>TF_05</mappedResponseCode>
+					<mappedResponseDescription>Transaction not Allowed</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>51</key>
+				<value>
+					<mappedResponseCode>TF_06</mappedResponseCode>
+					<mappedResponseDescription>Insufficient Balance</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>05</key>
+				<value>
+					<mappedResponseCode>TF_07</mappedResponseCode>
+					<mappedResponseDescription>Invalid Transaction</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<entry>
+				<key>03</key>
+				<value>
+					<mappedResponseCode>TF_08</mappedResponseCode>
+					<mappedResponseDescription>Invalid Transaction</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>93</key>
+				<value>
+					<mappedResponseCode>TF_09</mappedResponseCode>
+					<mappedResponseDescription>Transaction in Progress</mappedResponseDescription>
+				</value>
+			</entry>
+		
+			<entry>
+				<key>91</key>
+				<value>
+					<mappedResponseCode>TF_10</mappedResponseCode>
+					<mappedResponseDescription>Prepaid System Not Available</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>89</key>
+				<value>
+					<mappedResponseCode>TF_10</mappedResponseCode>
+					<mappedResponseDescription>Prepaid System Not Available</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<entry>
+				<key>34</key>
+				<value>
+					<mappedResponseCode>TF_11</mappedResponseCode>
+					<mappedResponseDescription>Fraud Attempted</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			
+			<entry>
+				<key>92</key>
+				<value>
+					<mappedResponseCode>TF_12</mappedResponseCode>
+					<mappedResponseDescription>General Error</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			
+			<entry>
+				<key>30</key>
+				<value>
+					<mappedResponseCode>TF_13</mappedResponseCode>
+					<mappedResponseDescription>Invalid Transaction Format</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<entry>
+				<key>12</key>
+				<value>
+					<mappedResponseCode>TF_13</mappedResponseCode>
+					<mappedResponseDescription>Invalid Transaction Format</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<entry>
+				<key>14</key>
+				<value>
+					<mappedResponseCode>TF_13</mappedResponseCode>
+					<mappedResponseDescription>Invalid Transaction Format</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<entry>
+				<key>45</key>
+				<value>
+					<mappedResponseCode>TF_13</mappedResponseCode>
+					<mappedResponseDescription>Invalid Transaction Format</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<entry>
+				<key>999</key>
+				<value>
+					<mappedResponseCode>TF_10</mappedResponseCode>
+					<mappedResponseDescription>Prepaid System Not Available</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<!-- telefonica errors start -->
+			
+</responsecodesMapping>
+			
+</telefonicaClientConfiguarations>
+

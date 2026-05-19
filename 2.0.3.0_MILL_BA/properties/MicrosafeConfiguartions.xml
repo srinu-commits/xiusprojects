@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<microsafeConfiguarations>
+
+		<restServiceUrl>http://200.53.180.93:4400/</restServiceUrl><!--test URL=http://200.53.180.93:4400/  -->
+		<idTerminalId>98765</idTerminalId>
+		<host>200.53.180.93:4400</host>
+		<timeOut>30</timeOut><!-- secs -->
+		<version>0</version><!-- API version number -->
+		
+		
+<transactionTypeServiceMapping>
+		
+		<entry>
+			<key>REC</key>
+			<value>
+				<serviceId>207</serviceId>
+				<format>tae</format>
+				<serviceName>client_pay_service</serviceName>
+			</value>
+		</entry>
+		<entry>
+			<key>PKT</key>
+			<value>
+				<serviceId>207</serviceId>
+				<serviceName>client_pay_service</serviceName>
+				<format>service</format>
+				
+			</value>
+		</entry>
+		<entry>
+			<key>SER</key>
+			<value>
+			<serviceId>207</serviceId>
+		    <serviceName>client_pay_service</serviceName>
+			<format>service</format>
+			</value>
+		</entry>
+		
+	
+</transactionTypeServiceMapping>
+	
+
+<responsecodesMapping>
+			
+			<!-- microsafe errors start -->
+			
+			<entry>
+				<key>01</key>
+				<value>
+					<mappedResponseCode>00</mappedResponseCode>
+					<mappedResponseDescription>Operation sucessful</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<entry>
+				<key>02</key>
+				<value>
+					<mappedResponseCode>MS_02</mappedResponseCode>
+					<mappedResponseDescription>Insufficient Balance</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<entry>
+				<key>03</key>
+				<value>
+					<mappedResponseCode>MS_03</mappedResponseCode>
+					<mappedResponseDescription>Connection Error</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<entry>
+				<key>04</key>
+				<value>
+					<mappedResponseCode>MS_04</mappedResponseCode>
+					<mappedResponseDescription>Invalid Parameters</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>05</key>
+				<value>
+					<mappedResponseCode>MS_05</mappedResponseCode>
+					<mappedResponseDescription>Invalid IP</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>06</key>
+				<value>
+					<mappedResponseCode>MS_06</mappedResponseCode>
+					<mappedResponseDescription>Transaction executed earlier</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>10</key>
+				<value>
+					<mappedResponseCode>MS_10</mappedResponseCode>
+					<mappedResponseDescription>Terminal/Device recognised</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>11</key>
+				<value>
+					<mappedResponseCode>MS_11</mappedResponseCode>
+					<mappedResponseDescription>Terminal/Device not recognised</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<entry>
+				<key>22</key>
+				<value>
+					<mappedResponseCode>MS_22</mappedResponseCode>
+					<mappedResponseDescription>No response</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>41</key>
+				<value>
+					<mappedResponseCode>MS_41</mappedResponseCode>
+					<mappedResponseDescription>Terminal/Device code invalid</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<entry>
+				<key>42</key>
+				<value>
+					<mappedResponseCode>MS_42</mappedResponseCode>
+					<mappedResponseDescription>Password not found/blank</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>43</key>
+				<value>
+					<mappedResponseCode>MS_43</mappedResponseCode>
+					<mappedResponseDescription>Telephone field should be 8 or 10 digits</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<entry>
+				<key>44</key>
+				<value>
+					<mappedResponseCode>MS_44</mappedResponseCode>
+					<mappedResponseDescription>IdServicio incorrect</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>45</key>
+				<value>
+					<mappedResponseCode>MS_45</mappedResponseCode>
+					<mappedResponseDescription>idProducto incorrect</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>46</key>
+				<value>
+					<mappedResponseCode>MS_46</mappedResponseCode>
+					<mappedResponseDescription>idDistribuidor incorrect</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<entry>
+				<key>47</key>
+				<value>
+					<mappedResponseCode>MS_47</mappedResponseCode>
+					<mappedResponseDescription>Invalid time format, should be YYYY/MM/DD hh:mm:ss</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>48</key>
+				<value>
+					<mappedResponseCode>MS_48</mappedResponseCode>
+					<mappedResponseDescription>idsucursal incorrect</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			
+			<entry>
+				<key>51</key>
+				<value>
+					<mappedResponseCode>MS_51</mappedResponseCode>
+					<mappedResponseDescription>Terminal not registered</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>52</key>
+				<value>
+					<mappedResponseCode>MS_52</mappedResponseCode>
+					<mappedResponseDescription>Credentials do not belong to the distributor</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>53</key>
+				<value>
+					<mappedResponseCode>MS_53</mappedResponseCode>
+					<mappedResponseDescription>Password not generated by administrator</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>54</key>
+				<value>
+					<mappedResponseCode>MS_54</mappedResponseCode>
+					<mappedResponseDescription>Incorrect Password</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>55</key>
+				<value>
+					<mappedResponseCode>MS_55</mappedResponseCode>
+					<mappedResponseDescription>Telephone/Reference number invalid</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>56</key>
+				<value>
+					<mappedResponseCode>MS_56</mappedResponseCode>
+					<mappedResponseDescription>Invalid amount</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>57</key>
+				<value>
+					<mappedResponseCode>MS_57</mappedResponseCode>
+					<mappedResponseDescription>Reference expired</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>60</key>
+				<value>
+					<mappedResponseCode>MS_60</mappedResponseCode>
+					<mappedResponseDescription>Product does not exist</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>61</key>
+				<value>
+					<mappedResponseCode>MS_61</mappedResponseCode>
+					<mappedResponseDescription>Service does not exist</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>62</key>
+				<value>
+					<mappedResponseCode>MS_62</mappedResponseCode>
+					<mappedResponseDescription>Product not related to the service</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>70</key>
+				<value>
+					<mappedResponseCode>MS_70</mappedResponseCode>
+					<mappedResponseDescription>Transaction not executed</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>71</key>
+				<value>
+					<mappedResponseCode>MS_71</mappedResponseCode>
+					<mappedResponseDescription>Could not find the balance of the reference</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>81</key>
+				<value>
+					<mappedResponseCode>MS_81</mappedResponseCode>
+					<mappedResponseDescription>System under maintenance, please try later</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>82</key>
+				<value>
+					<mappedResponseCode>MS_82</mappedResponseCode>
+					<mappedResponseDescription>Transaction exceeded permitted time, not executed</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<!-- microsafe errors end -->
+			
+			<!-- Internal agent error codes -->
+			<entry>
+				<key>1000</key>
+				<value>
+					<mappedResponseCode>MS_1000</mappedResponseCode>
+					<mappedResponseDescription>Unable To Communicate Microsafe System</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>1001</key>
+				<value>
+					<mappedResponseCode>MS_1001</mappedResponseCode>
+					<mappedResponseDescription>Transaction Timeout</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>999</key>
+				<value>
+					<mappedResponseCode>MS_999</mappedResponseCode>
+					<mappedResponseDescription>General Error</mappedResponseDescription>
+				</value>
+			</entry>
+			
+</responsecodesMapping>
+
+
+
+</microsafeConfiguarations>

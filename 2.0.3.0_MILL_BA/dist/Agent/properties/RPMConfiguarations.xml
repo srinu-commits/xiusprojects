@@ -1,0 +1,719 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<rpmConfiguarations>
+
+		<wsdlUrl>http://wspruebas.cedixvirtual.mx/redmas_plat/WebService/Service.asmx</wsdlUrl><!--test URL=http://wspruebas.cedixvirtual.mx/redmas_plat/WebService/Service.asmx  -->
+		<customerIdentifier>881916</customerIdentifier>
+		<branchIdentifier>1</branchIdentifier>
+		<boxIdentifier>16937</boxIdentifier>
+		<cashierPassword>150318</cashierPassword>
+		<doTransactionTimeout>40</doTransactionTimeout><!-- actual transaction timeout in secs -->
+		<checkTransactionTimeout>22</checkTransactionTimeout><!--  transaction enquiry timeout in secs -->
+		<validateCrendentialsTimerPeriod>86400</validateCrendentialsTimerPeriod><!-- in secs 86400 -->
+		<checkTransactionRetries>1</checkTransactionRetries>
+		<retryCheckTransactionWiatingTime>7</retryCheckTransactionWiatingTime><!-- wait time in secs to request checkTransaction second time if get the  checkTransaction response as "Transaction not found"   -->
+
+		<!-- <retryCheckTransactionTimeout>60</retryCheckTransactionTimeout> retry transaction enquiry timeout in secs -->
+	
+
+<responsecodesMapping>
+			
+			<!-- internal error codes -->
+			<entry>
+				<key>1000</key>
+				<value>
+					<mappedResponseCode>RPM_94</mappedResponseCode>
+					<mappedResponseDescription>Unable To Communicate RPM System</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>1001</key>
+				<value>
+					<mappedResponseCode>RPM_95</mappedResponseCode>
+					<mappedResponseDescription>Transaction Timeout</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>1003</key>
+				<value>
+					<mappedResponseCode>RPM_96</mappedResponseCode>
+					<mappedResponseDescription>Authentication Failed</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>999</key>
+				<value>
+					<mappedResponseCode>RPM_97</mappedResponseCode>
+					<mappedResponseDescription>General Error</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<!-- rpm errors start -->
+		
+		  <entry>
+            <key>000</key>
+            <value>
+                <mappedResponseCode>00</mappedResponseCode>
+                <mappedResponseDescription>Transacción exitosa</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>001</key>
+            <value>
+                <mappedResponseCode>RPM_01</mappedResponseCode>
+                <mappedResponseDescription>Código de producto inválido</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>002</key>
+            <value>
+                <mappedResponseCode>RPM_02</mappedResponseCode>
+                <mappedResponseDescription>Código de proveedor inválido</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>003</key>
+            <value>
+                <mappedResponseCode>RPM_03</mappedResponseCode>
+                <mappedResponseDescription>Datos del cliente incorrectos</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>004</key>
+            <value>
+                <mappedResponseCode>RPM_04</mappedResponseCode>
+                <mappedResponseDescription>Sucursal no encontrada</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>005</key>
+            <value>
+                <mappedResponseCode>RPM_05</mappedResponseCode>
+                <mappedResponseDescription>Producto deshabilitado</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>006</key>
+            <value>
+                <mappedResponseCode>RPM_06</mappedResponseCode>
+                <mappedResponseDescription>Producto no disponible</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>007</key>
+            <value>
+                <mappedResponseCode>RPM_07</mappedResponseCode>
+                <mappedResponseDescription>Tipo de producto inválido</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>008</key>
+            <value>
+                <mappedResponseCode>RPM_08</mappedResponseCode>
+                <mappedResponseDescription>Caja inválida</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>009</key>
+            <value>
+                <mappedResponseCode>RPM_09</mappedResponseCode>
+                <mappedResponseDescription>Error de conexión</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>010</key>
+            <value>
+                <mappedResponseCode>RPM_10</mappedResponseCode>
+                <mappedResponseDescription>Plataforma no disponible</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>011</key>
+            <value>
+                <mappedResponseCode>00</mappedResponseCode>
+                <mappedResponseDescription>Transacción exitosa</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>012</key>
+            <value>
+                <mappedResponseCode>RPM_12</mappedResponseCode>
+                <mappedResponseDescription>El saldo de la cuenta no es suficiente</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>013</key>
+            <value>
+                <mappedResponseCode>RPM_13</mappedResponseCode>
+                <mappedResponseDescription>Monto del producto inválido</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>014</key>
+            <value>
+                <mappedResponseCode>RPM_14</mappedResponseCode>
+                <mappedResponseDescription>Transacción no encontrada</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>015</key>
+            <value>
+                <mappedResponseCode>RPM_15</mappedResponseCode>
+                <mappedResponseDescription>IP no permitida</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>016</key>
+            <value>
+                <mappedResponseCode>RPM_16</mappedResponseCode>
+                <mappedResponseDescription>Id de cliente inválido</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>017</key>
+            <value>
+                <mappedResponseCode>RPM_17</mappedResponseCode>
+                <mappedResponseDescription>Id de sucursal inválido</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>018</key>
+            <value>
+                <mappedResponseCode>RPM_18</mappedResponseCode>
+                <mappedResponseDescription>Clave de cajero inválida</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>019</key>
+            <value>
+                <mappedResponseCode>RPM_19</mappedResponseCode>
+                <mappedResponseDescription>Teléfono inválido o no susceptible al abono</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>020</key>
+            <value>
+                <mappedResponseCode>RPM_20</mappedResponseCode>
+                <mappedResponseDescription>Código de tienda inválido</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>021</key>
+            <value>
+                <mappedResponseCode>RPM_21</mappedResponseCode>
+                <mappedResponseDescription>Número de caja inválido</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>022</key>
+            <value>
+                <mappedResponseCode>RPM_22</mappedResponseCode>
+                <mappedResponseDescription>La contraseña no puede ser null o vacía</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>023</key>
+            <value>
+                <mappedResponseCode>RPM_23</mappedResponseCode>
+                <mappedResponseDescription>Banco inválido</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>024</key>
+            <value>
+                <mappedResponseCode>RPM_24</mappedResponseCode>
+                <mappedResponseDescription>Número de documento inválido</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>025</key>
+            <value>
+                <mappedResponseCode>RPM_25</mappedResponseCode>
+                <mappedResponseDescription>Fecha de documento inválida</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>026</key>
+            <value>
+                <mappedResponseCode>RPM_26</mappedResponseCode>
+                <mappedResponseDescription>Error del proveedor</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>027</key>
+            <value>
+                <mappedResponseCode>RPM_27</mappedResponseCode>
+                <mappedResponseDescription>Sucursal deshabilitada</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>028</key>
+            <value>
+                <mappedResponseCode>RPM_28</mappedResponseCode>
+                <mappedResponseDescription>Cajero deshabilitado</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>029</key>
+            <value>
+                <mappedResponseCode>RPM_29</mappedResponseCode>
+                <mappedResponseDescription>Transaccion duplicada.</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>030</key>
+            <value>
+                <mappedResponseCode>RPM_30</mappedResponseCode>
+                <mappedResponseDescription>Número de celular inválido</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>031</key>
+            <value>
+                <mappedResponseCode>RPM_31</mappedResponseCode>
+                <mappedResponseDescription>Cliente deshabilitado</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>032</key>
+            <value>
+                <mappedResponseCode>RPM_32</mappedResponseCode>
+                <mappedResponseDescription>Pago previamente reportado</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>033</key>
+            <value>
+                <mappedResponseCode>RPM_33</mappedResponseCode>
+                <mappedResponseDescription>Lada no asignada</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>034</key>
+            <value>
+                <mappedResponseCode>RPM_34</mappedResponseCode>
+                <mappedResponseDescription>Posible transacción duplicada</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>035</key>
+            <value>
+                <mappedResponseCode>RPM_35</mappedResponseCode>
+                <mappedResponseDescription>Denegada</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>036</key>
+            <value>
+                <mappedResponseCode>RPM_36</mappedResponseCode>
+                <mappedResponseDescription>El proveedor no soporta reversos</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>037</key>
+            <value>
+                <mappedResponseCode>RPM_37</mappedResponseCode>
+                <mappedResponseDescription>Operación no permitida para este cliente</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>038</key>
+            <value>
+                <mappedResponseCode>RPM_38</mappedResponseCode>
+                <mappedResponseDescription>Transacción fallida</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>039</key>
+            <value>
+                <mappedResponseCode>RPM_39</mappedResponseCode>
+                <mappedResponseDescription>Reverso fuera de tiempo</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>040</key>
+            <value>
+                <mappedResponseCode>RPM_40</mappedResponseCode>
+                <mappedResponseDescription>Transacción Reversada exitosamente</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>041</key>
+            <value>
+                <mappedResponseCode>RPM_41</mappedResponseCode>
+                <mappedResponseDescription>Reverso rechazado por proveedor</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>042</key>
+            <value>
+                <mappedResponseCode>RPM_42</mappedResponseCode>
+                <mappedResponseDescription>Intento de reverso fallido</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>043</key>
+            <value>
+                <mappedResponseCode>RPM_43</mappedResponseCode>
+                <mappedResponseDescription>Caja deshabilitada</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>044</key>
+            <value>
+                <mappedResponseCode>RPM_44</mappedResponseCode>
+                <mappedResponseDescription>Error del proveedor (1)</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>045</key>
+            <value>
+                <mappedResponseCode>RPM_45</mappedResponseCode>
+                <mappedResponseDescription>Venta fuera de horario permitido</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>046</key>
+            <value>
+                <mappedResponseCode>RPM_46</mappedResponseCode>
+                <mappedResponseDescription>Referencia No válida</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>047</key>
+            <value>
+                <mappedResponseCode>RPM_47</mappedResponseCode>
+                <mappedResponseDescription>Rechazado</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>100</key>
+            <value>
+                <mappedResponseCode>RPM_48</mappedResponseCode>
+                <mappedResponseDescription>Servicio no disponible</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>101</key>
+            <value>
+                <mappedResponseCode>RPM_49</mappedResponseCode>
+                <mappedResponseDescription>Servicio no disponible (1)</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>102</key>
+            <value>
+                <mappedResponseCode>RPM_50</mappedResponseCode>
+                <mappedResponseDescription>Monto inválido de la transacción</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>103</key>
+            <value>
+                <mappedResponseCode>RPM_51</mappedResponseCode>
+                <mappedResponseDescription>Proveedor no disponible</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>104</key>
+            <value>
+                <mappedResponseCode>RPM_52</mappedResponseCode>
+                <mappedResponseDescription>Cuenta deshabilitada</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>105</key>
+            <value>
+                <mappedResponseCode>RPM_53</mappedResponseCode>
+                <mappedResponseDescription>Error de base de datos</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>106</key>
+            <value>
+                <mappedResponseCode>RPM_54</mappedResponseCode>
+                <mappedResponseDescription>Producto no disponible</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>107</key>
+            <value>
+                <mappedResponseCode>RPM_55</mappedResponseCode>
+                <mappedResponseDescription>Distribuidor no disponible</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>108</key>
+            <value>
+                <mappedResponseCode>RPM_56</mappedResponseCode>
+                <mappedResponseDescription>Longitud de referencia no valida</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>109</key>
+            <value>
+                <mappedResponseCode>RPM_57</mappedResponseCode>
+                <mappedResponseDescription>Número de Referencia Incorrecto. Por favor intente nuevamente</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>110</key>
+            <value>
+                <mappedResponseCode>RPM_58</mappedResponseCode>
+                <mappedResponseDescription>Factura previamente pagada</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>111</key>
+            <value>
+                <mappedResponseCode>RPM_59</mappedResponseCode>
+                <mappedResponseDescription>Zona inválida</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>112</key>
+            <value>
+                <mappedResponseCode>RPM_60</mappedResponseCode>
+                <mappedResponseDescription>Fecha de recibo inválida</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>113</key>
+            <value>
+                <mappedResponseCode>RPM_61</mappedResponseCode>
+                <mappedResponseDescription>Fecha de recibo no válida</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>114</key>
+            <value>
+                <mappedResponseCode>RPM_62</mappedResponseCode>
+                <mappedResponseDescription>Fecha de documento no permitida</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>115</key>
+            <value>
+                <mappedResponseCode>RPM_63</mappedResponseCode>
+                <mappedResponseDescription>Producto no asociado a este cliente</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>116</key>
+            <value>
+                <mappedResponseCode>RPM_64</mappedResponseCode>
+                <mappedResponseDescription>Suscriptor inexistente</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>120</key>
+            <value>
+                <mappedResponseCode>RPM_65</mappedResponseCode>
+                <mappedResponseDescription>Anti fraude habilitado (F)</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>121</key>
+            <value>
+                <mappedResponseCode>RPM_66</mappedResponseCode>
+                <mappedResponseDescription>Posible transacción duplicada</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>122</key>
+            <value>
+                <mappedResponseCode>RPM_67</mappedResponseCode>
+                <mappedResponseDescription>Anti fraude habilitado (B)</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>123</key>
+            <value>
+                <mappedResponseCode>RPM_68</mappedResponseCode>
+                <mappedResponseDescription>Anti fraude habilitado (C)</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>124</key>
+            <value>
+                <mappedResponseCode>RPM_69</mappedResponseCode>
+                <mappedResponseDescription>Anti fraude habilitado (D)</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>125</key>
+            <value>
+                <mappedResponseCode>RPM_70</mappedResponseCode>
+                <mappedResponseDescription>Anti fraude habilitado (E)</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>126</key>
+            <value>
+                <mappedResponseCode>RPM_71</mappedResponseCode>
+                <mappedResponseDescription>Anti fraude habilitado (G)</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>130</key>
+            <value>
+                <mappedResponseCode>RPM_72</mappedResponseCode>
+                <mappedResponseDescription>Clave de cajero expirada</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>131</key>
+            <value>
+                <mappedResponseCode>RPM_73</mappedResponseCode>
+                <mappedResponseDescription>Operación no soportada</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>132</key>
+            <value>
+                <mappedResponseCode>RPM_74</mappedResponseCode>
+                <mappedResponseDescription>Clave de cajero invalida</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>140</key>
+            <value>
+                <mappedResponseCode>RPM_75</mappedResponseCode>
+                <mappedResponseDescription>La referencia 1 no coincide con la especificación del producto</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>141</key>
+            <value>
+                <mappedResponseCode>RPM_76</mappedResponseCode>
+                <mappedResponseDescription>La referencia 2 no coincide con la especificación del producto</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>142</key>
+            <value>
+                <mappedResponseCode>RPM_77</mappedResponseCode>
+                <mappedResponseDescription>La referencia 3 no coincide con la especificación del producto</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>143</key>
+            <value>
+                <mappedResponseCode>RPM_78</mappedResponseCode>
+                <mappedResponseDescription>Factura Vencida</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>144</key>
+            <value>
+                <mappedResponseCode>RPM_79</mappedResponseCode>
+                <mappedResponseDescription>MAX TIME REACHED</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>145</key>
+            <value>
+                <mappedResponseCode>RPM_80</mappedResponseCode>
+                <mappedResponseDescription>Pago no realizado por sospecha de fraude. Notifique a soporte</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>146</key>
+            <value>
+                <mappedResponseCode>RPM_81</mappedResponseCode>
+                <mappedResponseDescription>Número de TAG incorrecto</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>147</key>
+            <value>
+                <mappedResponseCode>RPM_82</mappedResponseCode>
+                <mappedResponseDescription>Destino está bloqueado</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>148</key>
+            <value>
+                <mappedResponseCode>RPM_83</mappedResponseCode>
+                <mappedResponseDescription>Por seguridad su TAG no puede tener  más de $3</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>149</key>
+            <value>
+                <mappedResponseCode>RPM_84</mappedResponseCode>
+                <mappedResponseDescription>NA</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>150</key>
+            <value>
+                <mappedResponseCode>RPM_85</mappedResponseCode>
+                <mappedResponseDescription>La recarga no puede ser abonada. Actualmente se cuenta con un paquete vigente</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>151</key>
+            <value>
+                <mappedResponseCode>RPM_86</mappedResponseCode>
+                <mappedResponseDescription>Valor del importe debe ser mayor o igual a $50</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>152</key>
+            <value>
+                <mappedResponseCode>RPM_87</mappedResponseCode>
+                <mappedResponseDescription>No hay adeudo. La referencia ya ha sido pagada.</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>900</key>
+            <value>
+                <mappedResponseCode>RPM_88</mappedResponseCode>
+                <mappedResponseDescription>Error del proveedor (1)</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>901</key>
+            <value>
+                <mappedResponseCode>RPM_89</mappedResponseCode>
+                <mappedResponseDescription>Error del proveedor (2)</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>902</key>
+            <value>
+                <mappedResponseCode>RPM_90</mappedResponseCode>
+                <mappedResponseDescription>Error del proveedor (3)</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>903</key>
+            <value>
+                <mappedResponseCode>RPM_91</mappedResponseCode>
+                <mappedResponseDescription>Error del proveedor (4)</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>998</key>
+            <value>
+                <mappedResponseCode>RPM_92</mappedResponseCode>
+                <mappedResponseDescription>Error desconocido</mappedResponseDescription>
+            </value>
+        </entry>
+        <entry>
+            <key>999</key>
+            <value>
+                <mappedResponseCode>RPM_93</mappedResponseCode>
+                <mappedResponseDescription>Error general</mappedResponseDescription>
+            </value>
+        </entry>
+		
+		
+			<!-- rpm errors end -->
+
+</responsecodesMapping>
+
+
+
+</rpmConfiguarations>

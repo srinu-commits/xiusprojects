@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<attConfigurations>
+
+		<wsdlUrl>http://prueba.tiempoaireiusacell.com.mx:8018/wstdst.asmx</wsdlUrl><!--test URL= http://prueba.tiempoaireiusacell.com.mx:8018/wstdst.asmx -->
+		<userKey>WSPRUEBA001</userKey>
+		<passWord>123456abc</passWord>
+		<timeOut>30</timeOut><!-- secs -->
+	
+		<!-- Autoreversals configurations start -->
+		<autoReversalEnable>true</autoReversalEnable><!-- Values:true/false  if this value is true then only auto reversals will get fire on recharge timeout case or no reponse case -->
+		<autoReversalTimerDuration>60</autoReversalTimerDuration><!-- in secs 10 min-->
+		<autoReversalRetryMaxCount>5</autoReversalRetryMaxCount><!-- once this count is reached auto reversals will not fire -->
+		
+		<!-- list of  reversal stop error codes-->
+		<!-- In revsersal response  if the error code found in this configuation then auto reversal will be stopped for that transaction -->
+		<autoReversalRetryStopErrorCodes>00</autoReversalRetryStopErrorCodes>
+		<autoReversalRetryStopErrorCodes>94</autoReversalRetryStopErrorCodes>
+		<autoReversalRetryStopErrorCodes>30</autoReversalRetryStopErrorCodes>
+		<autoReversalRetryStopErrorCodes>51</autoReversalRetryStopErrorCodes>
+		<autoReversalRetryStopErrorCodes>NA</autoReversalRetryStopErrorCodes>
+		<!-- Autoreversals configurations end -->
+
+<responsecodesMapping>
+			<entry>
+				<key>00</key>
+				<value>
+					<mappedResponseCode>00</mappedResponseCode>
+					<mappedResponseDescription>Transaction Approved</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>1000</key>
+				<value>
+					<mappedResponseCode>ATT_15</mappedResponseCode>
+					<mappedResponseDescription>Unable To Communicate ATT System</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>1001</key>
+				<value>
+					<mappedResponseCode>ATT_16</mappedResponseCode>
+					<mappedResponseDescription>Transaction Timeout</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>1002</key>
+				<value>
+					<mappedResponseCode>ATT_17</mappedResponseCode>
+					<mappedResponseDescription>Unable to get Session</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>999</key>
+				<value>
+					<mappedResponseCode>ATT_18</mappedResponseCode>
+					<mappedResponseDescription>General Error</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<!-- at&t errors start -->
+			
+			<entry>
+				<key>05</key>
+				<value>
+					<mappedResponseCode>ATT_01</mappedResponseCode>
+					<mappedResponseDescription>Declined.The Transaction is not applicable</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<entry>
+				<key>06</key>
+				<value>
+					<mappedResponseCode>ATT_02</mappedResponseCode>
+					<mappedResponseDescription>There was an error undetermined in the process of the transaction</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<entry>
+				<key>09</key>
+				<value>
+					<mappedResponseCode>ATT_03</mappedResponseCode>
+					<mappedResponseDescription>Requirement in progress</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>13</key>
+				<value>
+					<mappedResponseCode>ATT_04</mappedResponseCode>
+					<mappedResponseDescription>Invalid Amount</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>30</key>
+				<value>
+					<mappedResponseCode>ATT_05</mappedResponseCode>
+					<mappedResponseDescription>Invalid Format</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>31</key>
+				<value>
+					<mappedResponseCode>ATT_06</mappedResponseCode>
+					<mappedResponseDescription>Bank not supported by the Router</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>40</key>
+				<value>
+					<mappedResponseCode>ATT_07</mappedResponseCode>
+					<mappedResponseDescription>Requested function not supported</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<entry>
+				<key>51</key>
+				<value>
+					<mappedResponseCode>ATT_08</mappedResponseCode>
+					<mappedResponseDescription>Distributor without balance</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>83</key>
+				<value>
+					<mappedResponseCode>ATT_09</mappedResponseCode>
+					<mappedResponseDescription>Invalid Phone Number</mappedResponseDescription>
+				</value>
+			</entry>
+		
+			<entry>
+				<key>91</key>
+				<value>
+					<mappedResponseCode>ATT_10</mappedResponseCode>
+					<mappedResponseDescription>Application with problems</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>77</key>
+				<value>
+					<mappedResponseCode>ATT_11</mappedResponseCode>
+					<mappedResponseDescription>Internal Time Out</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<entry>
+				<key>92</key>
+				<value>
+					<mappedResponseCode>ATT_12</mappedResponseCode>
+					<mappedResponseDescription>Iusacell without service</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>94</key>
+				<value>
+					<mappedResponseCode>ATT_13</mappedResponseCode>
+					<mappedResponseDescription>Duplicate Transaction</mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>85</key>
+				<value>
+					<mappedResponseCode>ATT_14</mappedResponseCode>
+					<mappedResponseDescription></mappedResponseDescription>
+				</value>
+			</entry>
+			<entry>
+				<key>30</key>
+				<value>
+					<mappedResponseCode>ATT_19</mappedResponseCode>
+					<mappedResponseDescription>TRANSACCION INVALIDA</mappedResponseDescription>
+				</value>
+			</entry>
+			
+			<!-- att errors end -->
+
+</responsecodesMapping>
+
+
+
+</attConfigurations>

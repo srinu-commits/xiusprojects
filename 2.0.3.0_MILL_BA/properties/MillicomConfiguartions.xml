@@ -1,0 +1,536 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+
+<millicomConfigurations>
+
+                <restServiceUrl></restServiceUrl>
+                <timeOut>30</timeOut><!-- secs -->
+                <version>0</version><!-- API version number -->
+                <apiKey>iP8YGykcyGp0dUIDoIQs7PmhCNA0WfKP</apiKey>
+
+
+        <responsecodesMapping>
+
+                        <!-- millicom errors start -->
+                        <entry>
+                                <key>400</key>
+                                <value>
+                                        <mappedResponseCode>ERR_346</mappedResponseCode>
+                                        <mappedResponseDescription>Non-empty parameters</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>400 BAD_REQUEST</key>
+                                <value>
+                                        <mappedResponseCode>400 BAD_REQUEST</mappedResponseCode>
+                                        <mappedResponseDescription>BAD Request</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>1006</key>
+                                <value>
+                                        <mappedResponseCode>ERR_42</mappedResponseCode>
+                                        <mappedResponseDescription>Invalid Status</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+
+
+                        <entry>
+                                <key>500</key>
+                                <value>
+                                        <mappedResponseCode>MC_500</mappedResponseCode>
+                                        <mappedResponseDescription>General error</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>5</key>
+                                <value>
+                                        <mappedResponseCode>ERR_5</mappedResponseCode>
+                                        <mappedResponseDescription>Inconsistent parameters</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>11</key>
+                                <value>
+                                        <mappedResponseCode>ERR_11</mappedResponseCode>
+                                        <mappedResponseDescription>Unable to get user logged in</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>13</key>
+                                <value>
+                                        <mappedResponseCode>ERR_13</mappedResponseCode>
+                                        <mappedResponseDescription>Non-existent currency type</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>17</key>
+                                <value>
+                                        <mappedResponseCode>ERR_17</mappedResponseCode>
+                                        <mappedResponseDescription>Incompatible actions pending</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>42</key>
+                                <value>
+                                        <mappedResponseCode>ERR_42</mappedResponseCode>
+                                        <mappedResponseDescription>Performance not allowed</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>86</key>
+                                <value>
+                                        <mappedResponseCode>ERR_86</mappedResponseCode>
+                                        <mappedResponseDescription>Performance not allowed by technology</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>93</key>
+                                <value>
+                                        <mappedResponseCode>ERR_93</mappedResponseCode>
+                                        <mappedResponseDescription>Restricted performance.</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>300001</key>
+                                <value>
+                                        <mappedResponseCode>ERR_300001</mappedResponseCode>
+                                        <mappedResponseDescription>Can't get tax</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>300017</key>
+                                <value>
+                                        <mappedResponseCode>ERR_300017</mappedResponseCode>
+                                        <mappedResponseDescription>Maximum number of promotions reached</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>300023</key>
+                                <value>
+                                        <mappedResponseCode>ERR_300023</mappedResponseCode>
+                                        <mappedResponseDescription>Wrong amount for coupon recharge</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>1300001</key>
+                                <value>
+                                        <mappedResponseCode>ERR_1300001</mappedResponseCode>
+                                        <mappedResponseDescription>Non-existent promotion</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>300013</key>
+                                <value>
+                                        <mappedResponseCode>ERR_300013</mappedResponseCode>
+                                        <mappedResponseDescription>Non-existent promotion</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                <key>115</key>
+                                <value>
+                                        <mappedResponseCode>ERR_42</mappedResponseCode>
+                                        <mappedResponseDescription>Refill not accepted</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>99999</key>
+                                <value>
+                                        <mappedResponseCode>ERR_99999</mappedResponseCode>
+                                        <mappedResponseDescription>Uncategorized error</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                 <key>505</key>
+                                  <value>
+                                        <mappedResponseCode>ERR_99999</mappedResponseCode>
+                                           <mappedResponseDescription>No Error defined in Billing System</mappedResponseDescription>
+                                                                                                                                                                                                           </value>
+                                                                                                                                                                                                           </entry>
+                        <entry>
+                                <key>1</key>
+                                <value>
+                                        <mappedResponseCode>ERR_1</mappedResponseCode>
+                                        <mappedResponseDescription>SUB NOT FOUND</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>2006</key>
+                                <value>
+                                        <mappedResponseCode>ERR_2006</mappedResponseCode>
+                                        <mappedResponseDescription>sub not found</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>00</key>
+                                <value>
+                                        <mappedResponseCode>00</mappedResponseCode>
+                                        <mappedResponseDescription>Operation sucessful</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>1000</key>
+                                <value>
+                                        <mappedResponseCode>ERR_CF</mappedResponseCode>
+                                        <mappedResponseDescription>Unable to connect</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>1004</key>
+                                <value>
+                                        <mappedResponseCode>ERR_TIME_OUT</mappedResponseCode>
+                                        <mappedResponseDescription>Connection Time Out</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                <key>102</key>
+                                <value>
+                                        <mappedResponseCode>ERR_1</mappedResponseCode>
+                                        <mappedResponseDescription>Subscriber not found</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                <key>103</key>
+                                <value>
+                                        <mappedResponseCode>ERR_344</mappedResponseCode>
+                                        <mappedResponseDescription>Account barred from refill</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>104</key>
+                                <value>
+                                        <mappedResponseCode>MC_104</mappedResponseCode>
+                                        <mappedResponseDescription>Temporary blocked</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                <key>105</key>
+                                <value>
+                                        <mappedResponseCode>MC_104</mappedResponseCode>
+                                        <mappedResponseDescription>Dedicated account not allowed</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>115</key>
+                                <value>
+                                        <mappedResponseCode>ERR_42</mappedResponseCode>
+                                        <mappedResponseDescription>Refill not accepted</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                <key>117</key>
+                                <value>
+                                        <mappedResponseCode>MS_117</mappedResponseCode>
+                                        <mappedResponseDescription>Service class change not allowed</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>120</key>
+                                <value>
+                                        <mappedResponseCode>ERR_225</mappedResponseCode>
+                                        <mappedResponseDescription>Invalid refill profile</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                <key>121</key>
+                                <value>
+                                        <mappedResponseCode>MS_121</mappedResponseCode>
+                                        <mappedResponseDescription>Supervision period too long</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>122</key>
+                                <value>
+                                        <mappedResponseCode>MC_122</mappedResponseCode>
+                                        <mappedResponseDescription>Service fee period too long</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                <key>123</key>
+                                <value>
+                                        <mappedResponseCode>ERR_344</mappedResponseCode>
+                                        <mappedResponseDescription>Max credit limit exceded</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>124</key>
+                                <value>
+                                        <mappedResponseCode>MC_124</mappedResponseCode>
+                                        <mappedResponseDescription>Below minimum balance</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                <key>126</key>
+                                <value>
+                                        <mappedResponseCode>MC_104</mappedResponseCode>
+                                        <mappedResponseDescription>Account not active</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>127</key>
+                                <value>
+                                        <mappedResponseCode>ERR_127</mappedResponseCode>
+                                        <mappedResponseDescription>Accumulator not available</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                <key>153</key>
+                                <value>
+                                        <mappedResponseCode>ERR_225</mappedResponseCode>
+                                        <mappedResponseDescription>Dedicated account max credit limit exceeded</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>160</key>
+                                <value>
+                                        <mappedResponseCode>MC_160</mappedResponseCode>
+                                        <mappedResponseDescription>Operation not allowed from current location</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                <key>161</key>
+                                <value>
+                                        <mappedResponseCode>MS_161</mappedResponseCode>
+                                        <mappedResponseDescription>Failed to get location information</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>165</key>
+                                <value>
+                                        <mappedResponseCode>ERR_207</mappedResponseCode>
+                                        <mappedResponseDescription>Offer not found</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                <key>167</key>
+                                <value>
+                                        <mappedResponseCode>MS_167</mappedResponseCode>
+                                        <mappedResponseDescription>Invalid unit type</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>176</key>
+                                <value>
+                                        <mappedResponseCode>ERR_344</mappedResponseCode>
+                                        <mappedResponseDescription>Refill denied, First IVR call not made</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                <key>177</key>
+                                <value>
+                                        <mappedResponseCode>ERR_344</mappedResponseCode>
+                                        <mappedResponseDescription>Refill denied, Account not active</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>178</key>
+                                <value>
+                                        <mappedResponseCode>ERR_344</mappedResponseCode>
+                                        <mappedResponseDescription>Refill denied, Service fee period Expired</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                <key>179</key>
+                                <value>
+                                        <mappedResponseCode>ERR_344</mappedResponseCode>
+                                        <mappedResponseDescription>Refill denied, Supervision period Expired</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>182</key>
+                                <value>
+                                        <mappedResponseCode>ERR_42</mappedResponseCode>
+                                        <mappedResponseDescription>Feature not allowed for Subscription Category</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                <key>197</key>
+                                <value>
+                                        <mappedResponseCode>MS_197</mappedResponseCode>
+                                        <mappedResponseDescription>Periodic account management evaluation failed</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>214</key>
+                                <value>
+                                        <mappedResponseCode>MC_214</mappedResponseCode>
+                                        <mappedResponseDescription>One or several of the provided offers are not defined or there is a mismatch between provided offer type and the offer type definition.
+                                                                                           Also used in case the offer type is not supported for the requested update or external product id is used for an offer which is not
+                                                                                           product capable.
+                                        </mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                <key>225</key>
+                                <value>
+                                        <mappedResponseCode>MS_225</mappedResponseCode>
+                                        <mappedResponseDescription>The offer start date cannot be changed because the offer is already active.</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>247</key>
+                                <value>
+                                        <mappedResponseCode>MC_247</mappedResponseCode>
+                                        <mappedResponseDescription>Product not found</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                <key>248</key>
+                                <value>
+                                        <mappedResponseCode>MS_248</mappedResponseCode>
+                                        <mappedResponseDescription>Shared account offer is not allowed on a subordinate subscriber.</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>256</key>
+                                <value>
+                                        <mappedResponseCode>MC_256</mappedResponseCode>
+                                        <mappedResponseDescription>Attribute name does not exist</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                <key>260</key>
+                                <value>
+                                        <mappedResponseCode>MS_260</mappedResponseCode>
+                                        <mappedResponseDescription>Capability not available</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>262</key>
+                                <value>
+                                        <mappedResponseCode>MC_262</mappedResponseCode>
+                                        <mappedResponseDescription>Attribute update action not allowed for this attribute</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                <key>264</key>
+                                <value>
+                                        <mappedResponseCode>MS_264</mappedResponseCode>
+                                        <mappedResponseDescription>The result of the operation would be a nominal value that is out of bounds.</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>265</key>
+                                <value>
+                                        <mappedResponseCode>MC_265</mappedResponseCode>
+                                        <mappedResponseDescription>Too many Usage Accumulators</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                <key>266</key>
+                                <value>
+                                        <mappedResponseCode>MS_266</mappedResponseCode>
+                                        <mappedResponseDescription>Permission denied</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>273</key>
+                                <value>
+                                        <mappedResponseCode>ERR_344</mappedResponseCode>
+                                        <mappedResponseDescription>Operation not allowed on subscriber marked for rerating</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                <key>312</key>
+                                <value>
+                                        <mappedResponseCode>MS_312</mappedResponseCode>
+                                        <mappedResponseDescription>External order failed (signaling failure)</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>313</key>
+                                <value>
+                                        <mappedResponseCode>MS_313</mappedResponseCode>
+                                        <mappedResponseDescription>External order not accepted (Used when EOC return with error code)</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>314</key>
+                                <value>
+                                        <mappedResponseCode>MC_314</mappedResponseCode>
+                                        <mappedResponseDescription>External order time-out</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+                        <entry>
+                                <key>315</key>
+                                <value>
+                                        <mappedResponseCode>MS_315</mappedResponseCode>
+                                        <mappedResponseDescription>Bundle ID invalid or does not exist</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>316</key>
+                                <value>
+                                        <mappedResponseCode>MS_316</mappedResponseCode>
+                                        <mappedResponseDescription>Offer service ID invalid or does not exist</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>317</key>
+                                <value>
+                                        <mappedResponseCode>MC_317</mappedResponseCode>
+                                        <mappedResponseDescription>Bundle instance ID invalid or does not exist</mappedResponseDescription>
+                                </value>
+                        </entry>
+                        <entry>
+                                <key>100</key>
+                                <value>
+                                                <mappedResponseCode>ERR_99999</mappedResponseCode>
+                                                        <mappedResponseDescription>Uncategorized error</mappedResponseDescription>
+                                                        </value>
+                                                </entry>
+
+
+
+                        <entry>
+                                <key>999</key>
+                                <value>
+                                        <mappedResponseCode>MS_999</mappedResponseCode>
+                                        <mappedResponseDescription>Internal Server Error</mappedResponseDescription>
+                                </value>
+                        </entry>
+
+
+                        <entry>
+                              <key>409</key>
+                              <value>
+                                  <mappedResponseCode>ERR_346</mappedResponseCode>
+                                  <mappedResponseDescription>The balance is less than the amount to reverse</mappedResponseDescription>
+                              </value>
+                      </entry>
+
+                      <entry>
+                                <key>1003</key>
+                                <value>
+                                <mappedResponseCode>ERR_207</mappedResponseCode>
+                                <mappedResponseDescription>Data out of bounds</mappedResponseDescription>
+                                </value>
+                     </entry>
+
+</responsecodesMapping>
+
+
+
+</millicomConfigurations>

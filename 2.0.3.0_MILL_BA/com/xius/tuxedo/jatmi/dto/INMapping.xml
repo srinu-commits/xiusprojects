@@ -1,0 +1,356 @@
+<?xml version="1.0"?>
+<!DOCTYPE mapping PUBLIC "-//EXOLAB/Castor Object Mapping DTD Version 1.0//EN"
+                         "http://castor.org/mapping.dtd">
+
+<mapping>
+        
+        <class name="com.xius.tuxedo.jatmi.dto.INRequestDTO">
+                <map-to xml="REQUEST"/>
+                <field name="actInRq" type="com.xius.tuxedo.jatmi.dto.AcctInqReq">
+                    <bind-xml name="acctInqReq"/>
+                </field>
+                <field name="replAcctReq" type="com.xius.tuxedo.jatmi.dto.ReplAcctReq">
+                    <bind-xml name="replAcctReq"/>
+                </field>
+                <field name="cardInqReq" type="com.xius.tuxedo.jatmi.dto.CardInqReq">
+                    <bind-xml name="cardInqReq"/>
+                </field>
+                <field name="cardUpdReq" type="com.xius.tuxedo.jatmi.dto.CardUpdReq">
+                    <bind-xml name="cardUpdReq"/>
+                </field>
+                <field name="revReplAcctReq" type="com.xius.tuxedo.jatmi.dto.RevReplAcctReq">
+                    <bind-xml name="revReplAcctReq"/>
+                </field>
+                <field name="pingReq" type="java.lang.String">
+                        <bind-xml name="pingReq" node="element"/>
+                </field>
+                <field name="version" type="java.lang.String">
+                     <bind-xml name="version" node="attribute"/>
+                </field>
+        </class>
+
+        <class name="com.xius.tuxedo.jatmi.dto.AcctInqReq">
+                <map-to xml="acctInqReq"/>
+                <field name="user" type="com.xius.tuxedo.jatmi.dto.User">
+                    <bind-xml name="user"/>
+                </field>
+                <field name="acctId" type="com.xius.tuxedo.jatmi.dto.AcctID">
+                    <bind-xml name="acctID"/>
+                </field>
+        </class>
+
+        <class name="com.xius.tuxedo.jatmi.dto.ReplAcctReq">
+                <map-to xml="replAcctReq"/>
+                <field name="user" type="com.xius.tuxedo.jatmi.dto.User">
+                    <bind-xml name="user"/>
+                </field>
+                <field name="acctID" type="com.xius.tuxedo.jatmi.dto.AcctID">
+                    <bind-xml name="acctID"/>
+                </field>
+                <field name="replDetails" type="com.xius.tuxedo.jatmi.dto.ReplDetails">
+                    <bind-xml name="replDetails"/>
+                </field>
+                <field name="comment" type="java.lang.String">
+                        <bind-xml name="comment" node="element"/>
+                </field>
+        </class>
+        
+        <class name="com.xius.tuxedo.jatmi.dto.RevReplAcctReq">
+                <map-to xml="revReplAcctReq"/>
+                <field name="user" type="com.xius.tuxedo.jatmi.dto.User">
+                    <bind-xml name="user"/>
+                </field>
+                <field name="acctID" type="com.xius.tuxedo.jatmi.dto.AcctID">
+                    <bind-xml name="acctID"/>
+                </field>
+                <field name="origTransID" type="java.lang.String">
+                    <bind-xml name="origTransID" node="element"/>
+                </field>
+                <field name="comment" type="java.lang.String">
+                        <bind-xml name="comment" node="element"/>
+                </field>
+        </class>
+
+        <class name="com.xius.tuxedo.jatmi.dto.CardInqReq">
+                <map-to xml="cardInqReq"/>
+                <field name="user" type="com.xius.tuxedo.jatmi.dto.User">
+                    <bind-xml name="user"/>
+                </field>
+                <field name="cardID" type="java.lang.String">
+                    <bind-xml name="cardID" node="element"/>
+                </field>
+        </class>
+        <class name="com.xius.tuxedo.jatmi.dto.CardUpdReq">
+                <map-to xml="cardUpdReq"/>
+                <field name="user" type="com.xius.tuxedo.jatmi.dto.User">
+                    <bind-xml name="user"/>
+                </field>
+                <field name="cardID" type="java.lang.String">
+                    <bind-xml name="cardID" node="element"/>
+                </field>
+                <field name="comment" type="java.lang.String">
+                    <bind-xml name="comment" node="element"/>
+                </field>
+                <field name="newCard" type="com.xius.tuxedo.jatmi.dto.NewCard">
+                    <bind-xml name="newCard"/>
+                </field>
+                <field name="origCard" type="com.xius.tuxedo.jatmi.dto.OrigCard">
+                    <bind-xml name="origCard"/>
+                </field>
+        </class>
+        <class name="com.xius.tuxedo.jatmi.dto.NewCard">
+                <map-to xml="newCard"/>
+                <field name="newCard" type="com.xius.tuxedo.jatmi.dto.Card">
+                    <bind-xml name="card"/>
+                </field>
+        </class>
+        <class name="com.xius.tuxedo.jatmi.dto.OrigCard">
+                <map-to xml="origCard"/>
+                <field name="origCard" type="com.xius.tuxedo.jatmi.dto.Card">
+                    <bind-xml name="card"/>
+                </field>
+        </class>
+        
+
+        <class name="com.xius.tuxedo.jatmi.dto.ReplDetails">
+                <field name="type" type="java.lang.String">
+                        <bind-xml name="type" node="attribute"/>
+                </field>
+                <field name="amount" type="java.lang.String">
+                        <bind-xml name="amount" node="attribute"/>
+                </field>
+                <field name="passCode" type="java.lang.String">
+                        <bind-xml name="passCode" node="attribute"/>
+                </field>
+                <field name="taxAmount" type="java.lang.String">
+                        <bind-xml name="taxAmount" node="attribute"/>
+                </field>
+                <field name="posLocation" type="java.lang.String">
+                        <bind-xml name="posLocation" node="attribute"/>
+                </field>
+                <field name="transTime" type="java.lang.String">
+                        <bind-xml name="transTime" node="attribute"/>
+                </field>
+                <field name="pmtType" type="java.lang.String">
+                        <bind-xml name="pmtType" node="attribute"/>
+                </field>
+                <field name="ccAuthCode" type="java.lang.String">
+                        <bind-xml name="ccAuthCode" node="attribute"/>
+                </field>
+        </class>
+
+        <class name="com.xius.tuxedo.jatmi.dto.User">
+                <field name="interfac" type="java.lang.String">
+                        <bind-xml name="interface" node="attribute"/>
+                </field>
+                <field name="language" type="java.lang.String">
+                        <bind-xml name="language" node="attribute"/>
+                </field>
+                <field name="userID" type="java.lang.String">
+                        <bind-xml name="userID" node="element"/>
+                </field>
+                <field name="password" type="java.lang.String">
+                        <bind-xml name="password" node="element"/>
+                </field>
+        </class>
+
+        <class name="com.xius.tuxedo.jatmi.dto.AcctID">
+                <field name="type" type="java.lang.String">
+                        <bind-xml name="type" node="attribute"/>
+                </field>
+                <field name="actId" type="java.lang.String">
+                        <bind-xml name="actId" node="text"/>
+                </field>
+        </class>
+
+<!--  RESPONSE HANDLERS-->
+        <class name="com.xius.tuxedo.jatmi.dto.INResponseDTO">
+                <map-to xml="RESPONSE"/>
+                <field name="acctInqRsp" type="com.xius.tuxedo.jatmi.dto.AcctInqRsp">
+                    <bind-xml name="acctInqRsp"/>
+                </field>
+                <field name="replAcctRsp" type="com.xius.tuxedo.jatmi.dto.ReplAcctRsp">
+                    <bind-xml name="replAcctRsp"/>
+                </field>
+                <field name="revReplAcctRsp" type="com.xius.tuxedo.jatmi.dto.RevReplAcctRsp">
+                    <bind-xml name="revReplAcctRsp"/>
+                </field>
+                
+                <field name="cardInqRsp" type="com.xius.tuxedo.jatmi.dto.CardInqRsp">
+                    <bind-xml name="cardInqRsp"/>
+                </field>
+                <field name="cardUpdRsp" type="com.xius.tuxedo.jatmi.dto.CardUpdRsp">
+                    <bind-xml name="cardUpdRsp"/>
+                </field>
+                <field name="pingRsp" type="com.xius.tuxedo.jatmi.dto.PingRsp">
+                    <bind-xml name="pingRsp"/>
+                </field>
+                
+                <field name="version" type="java.lang.String">
+                     <bind-xml name="version" node="attribute"/>
+                </field>
+                <field name="transID" type="java.lang.String">
+                     <bind-xml name="transID" node="attribute"/>
+                </field>
+        </class>
+        <class name="com.xius.tuxedo.jatmi.dto.AcctInqRsp">
+                <map-to xml="acctInqRsp"/>
+                <field name="responseStatus" type="com.xius.tuxedo.jatmi.dto.ResponseStatus">
+                    <bind-xml name="responseStatus"/>
+                </field>
+                <field name="acct" type="com.xius.tuxedo.jatmi.dto.Acct">
+                    <bind-xml name="acct"/>
+                </field>
+        </class>
+        <class name="com.xius.tuxedo.jatmi.dto.PingRsp">
+                <map-to xml="pingRsp"/>
+                <field name="responseStatus" type="com.xius.tuxedo.jatmi.dto.ResponseStatus">
+                    <bind-xml name="responseStatus"/>
+                </field>
+        </class>
+        
+        <class name="com.xius.tuxedo.jatmi.dto.ReplAcctRsp">
+                <map-to xml="replAcctRsp"/>
+                <field name="responseStatus" type="com.xius.tuxedo.jatmi.dto.ResponseStatus">
+                    <bind-xml name="responseStatus"/>
+                </field>
+                <field name="acct" type="com.xius.tuxedo.jatmi.dto.Acct">
+                    <bind-xml name="acct"/>
+                </field>
+        </class>
+        <class name="com.xius.tuxedo.jatmi.dto.RevReplAcctRsp">
+                <map-to xml="RevReplAcctRsp"/>
+                <field name="responseStatus" type="com.xius.tuxedo.jatmi.dto.ResponseStatus">
+                    <bind-xml name="responseStatus"/>
+                </field>
+                <field name="acct" type="com.xius.tuxedo.jatmi.dto.Acct">
+                    <bind-xml name="acct"/>
+                </field>
+        </class>
+        <class name="com.xius.tuxedo.jatmi.dto.CardInqRsp">
+                <map-to xml="cardInqRsp"/>
+                <field name="responseStatus" type="com.xius.tuxedo.jatmi.dto.ResponseStatus">
+                    <bind-xml name="responseStatus"/>
+                </field>
+                <field name="cardID" type="java.lang.String">
+                    <bind-xml name="cardID" node="element"/>
+                </field>
+                <field name="card" type="com.xius.tuxedo.jatmi.dto.Card">
+                    <bind-xml name="card"/>
+                </field>
+        </class>
+        <class name="com.xius.tuxedo.jatmi.dto.CardUpdRsp">
+                <map-to xml="cardUpdRsp"/>
+                <field name="responseStatus" type="com.xius.tuxedo.jatmi.dto.ResponseStatus">
+                    <bind-xml name="responseStatus"/>
+                </field>
+                <field name="cardID" type="java.lang.String">
+                    <bind-xml name="cardID" node="element"/>
+                </field>
+                <field name="card" type="com.xius.tuxedo.jatmi.dto.Card">
+                    <bind-xml name="card"/>
+                </field>
+        </class>
+        
+        <class name="com.xius.tuxedo.jatmi.dto.Card">
+                <field name="status" type="java.lang.String">
+                        <bind-xml name="status" node="attribute"/>
+                </field>
+                <field name="faceValue" type="java.lang.String">
+                        <bind-xml name="faceValue" node="element"/>
+                </field>
+                <field name="activationFee" type="java.lang.String">
+                        <bind-xml name="activationFee" node="element"/>
+                </field>
+                <field name="replFee" type="java.lang.String">
+                        <bind-xml name="replFee" node="element"/>
+                </field>
+                <field name="globalFreeMins" type="java.lang.String">
+                        <bind-xml name="globalFreeMins" node="element"/>
+                </field>
+                <field name="freeMins1" type="java.lang.String">
+                        <bind-xml name="freeMins1" node="element"/>
+                </field>
+                <field name="freeMins2" type="java.lang.String">
+                        <bind-xml name="freeMins2" node="element"/>
+                </field>
+                <field name="freeMins3" type="java.lang.String">
+                        <bind-xml name="freeMins3" node="element"/>
+                </field>
+                <field name="freeMins4" type="java.lang.String">
+                        <bind-xml name="freeMins4" node="element"/>
+                </field>
+                <field name="freeMins5" type="java.lang.String">
+                        <bind-xml name="freeMins5" node="element"/>
+                </field>
+                
+        </class>
+        
+        
+        <class name="com.xius.tuxedo.jatmi.dto.ResponseStatus">
+                <field name="status" type="java.lang.String">
+                        <bind-xml name="status" node="attribute"/>
+                </field>
+                <field name="errorDescription" type="java.lang.String">
+                        <bind-xml name="errorDescription" node="element"/>
+                </field>
+                <field name="errorNumber" type="java.lang.String">
+                        <bind-xml name="errorNumber" node="element"/>
+                </field>
+        </class>
+        <class name="com.xius.tuxedo.jatmi.dto.Acct">
+                <field name="status" type="java.lang.String">
+                        <bind-xml name="status" node="attribute"/>
+                </field>
+                <field name="language" type="java.lang.String">
+                        <bind-xml name="language" node="attribute"/>
+                </field>
+                <field name="servicePlanInd" type="java.lang.String">
+                        <bind-xml name="servicePlanInd" node="attribute"/>
+                </field>
+                
+                <field name="min" type="java.lang.String">
+                        <bind-xml name="min" node="element"/>
+                </field>
+                <field name="cardID" type="java.lang.String">
+                        <bind-xml name="cardID" node="element"/>
+                </field>
+                <field name="expDate" type="java.lang.String">
+                        <bind-xml name="expDate" node="element"/>
+                </field>
+                <field name="cancelDate" type="java.lang.String">
+                        <bind-xml name="cancelDate" node="element"/>
+                </field>
+                <field name="securityCode" type="java.lang.String">
+                        <bind-xml name="securityCode" node="element"/>
+                </field>
+                <field name="roamingAllowed" type="java.lang.String">
+                        <bind-xml name="roamingAllowed" node="element"/>
+                </field>
+                <field name="internationalAllowed" type="java.lang.String">
+                        <bind-xml name="internationalAllowed" node="element"/>
+                </field>
+                <field name="homeCarrierCode" type="java.lang.String">
+                        <bind-xml name="homeCarrierCode" node="element"/>
+                </field>
+                <field name="messageLevel" type="java.lang.String">
+                        <bind-xml name="messageLevel" node="element"/>
+                </field>
+                <field name="serviceClass" type="java.lang.String">
+                        <bind-xml name="serviceClass" node="element"/>
+                </field>
+
+                <field name="balance" type="com.xius.tuxedo.jatmi.dto.Balance">
+                    <bind-xml name="balance"/>
+                </field>
+        </class>
+
+        <class name="com.xius.tuxedo.jatmi.dto.Balance">
+                <field name="currency" type="java.lang.String">
+                        <bind-xml name="currency" node="attribute"/>
+                </field>
+                <field name="balance" type="java.lang.String">
+                        <bind-xml name="balance" node="text"/>
+                </field>
+        </class>
+</mapping>
